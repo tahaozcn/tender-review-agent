@@ -1,0 +1,14 @@
+item,description,qty,unit,unit_price,total
+1,"Automatic transfer switch utility/generator, 3200 A",1,pc,33749.99,33749.99
+2,Surge protection device type 1+2,2,pcs,1931.06,3862.12
+3,"Overhead busbar trunking 1600 A, tap-off every 600 mm",240,m,390.71,93770.4
+4,"Modular online UPS, 600 kW, double conversion, supply and installation, each with external wrap-around maintenance bypass panel",3,pcs,123133.06,369399.18
+5,"Earthing and equipotential bonding, connected to existing ring",1,lot,12009.36,12009.36
+6,"Load bank test, full rated load, 4 h, load bank hire included",1,lot,14492.02,14492.02
+7,Tap-off box 63 A 3P with Modbus energy meter,96,pcs,694.14,66637.44
+8,"Li-ion battery system with cabinets and BMS, 10 min autonomy at 600 kW",3,sets,67061.24,201183.72
+9,"MDB, 3200 A rated current, form 4b, type tested acc. to IEC 61439",2,pcs,83180.18,166360.36
+10,"On-site operator training, 3 days, and as-built drawings",1,lot,4720.96,4720.96
+11,Short-circuit and selectivity study,1,lot,5847.22,5847.22
+12,"Halogen-free power cables, class B2ca, supply, laying and termination",1,lot,96014.95,96014.95
+,TOTAL,,,,1068047.72

@@ -1,0 +1,32 @@
+item,description,qty,unit,unit_price,total
+1,Surge protection device type 1+2,2,pcs,2039.02,4078.04
+2,"Chilled water buffer tank, 10 m3, vessel 1",1,pc,14399.34,14399.34
+3,Chilled water pump with VSD (2 duty + 1 standby),3,pcs,9079.33,27237.99
+4,Short-circuit and selectivity study,1,lot,6183.65,6183.65
+5,Project management and documentation,1,lot,12000,12000
+6,"CRAH unit, 120 kW sensible, EC fans, north side",8,pcs,20579.53,164636.24
+7,"Tap-off box 63 A 3P with Modbus energy meter, side B",48,pcs,660.3,31694.4
+8,"Preventive maintenance, 24 months, 4 visits per year",1,lot,23395.67,23395.67
+9,"Pre-insulated steel pipework incl. valves, supports and pressure test",1,lot,187021.01,187021.01
+10,"Acoustic enclosure for chiller, max. 60 dB(A) at 10 m",3,pcs,15966.85,47900.55
+11,"Air-cooled free-cooling chiller, 750 kW at 38 °C ambient, delivered, craned to the roof and set on steelwork",3,pcs,134929.15,404787.45
+12,Commissioning incl. 24 h integrated heat load test at 100% load,1,lot,18792.46,18792.46
+13,"Modular online UPS, 600 kW, double conversion, duty units, supply and installation",2,pcs,123898.5,247797.0
+14,"Overhead busbar trunking 1600 A, tap-off every 600 mm, rows F to H",90,m,424.78,38230.2
+15,"Load bank test, full rated load, 4 h, load bank hire included",1,lot,14453.42,14453.42
+16,"Option, not in scope of tender: remote monitoring subscription, 12 months",1,lot,3600,3600
+17,"Chilled water buffer tank, 10 m3, vessel 2",1,pc,15079.95,15079.95
+18,"On-site operator training, 3 days, and as-built drawings",1,lot,4531.76,4531.76
+19,"Automatic transfer switch utility/generator, 3200 A",1,pc,31734.54,31734.54
+20,Water ingress alarm: sense rope below raised floor following all pipe routes,1,lot,14416.93,14416.93
+21,"Overhead busbar trunking 1600 A, tap-off every 600 mm, rows A to E",150,m,389.6,58440.0
+22,"Tap-off box 63 A 3P with Modbus energy meter, side A",48,pcs,710.92,34124.16
+23,External maintenance bypass panel,3,pcs,7383.31,22149.93
+24,Plant controller with BACnet/IP integration to existing BMS,1,lot,24484.97,24484.97
+25,"Main LV switchboard 3200 A, form 4b, IEC 61439",2,pcs,82993.08,165986.16
+26,"Modular online UPS, 600 kW, double conversion, redundant unit, supply and installation",1,pc,116482.36,116482.36
+27,"Li-ion battery system with cabinets and BMS, 10 min autonomy at 600 kW",3,sets,67695.22,203085.66
+28,"Halogen-free power cables, class B2ca, supply, laying and termination, incl. earthing, equipotential bonding and tie-in to the existing earth ring",1,lot,100672.59,100672.59
+29,"CRAH unit, 120 kW sensible, EC fans, south side",6,pcs,21507.14,129042.84
+30,"Critical spares: 1 compressor, 2 fan motors, 1 controller board",1,set,18288.61,18288.61
+,TOTAL,,,,2184727.88

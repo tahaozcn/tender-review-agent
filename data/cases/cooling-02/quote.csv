@@ -1,0 +1,14 @@
+item,description,qty,unit,unit_price,total
+1,"Circulator, inverter driven, 2+1 configuration",3,pcs,8980.19,26940.57
+2,"Acoustic enclosure for chiller, max. 60 dB(A) at 10 m",3,pcs,16393.6,49180.8
+3,Leak detection system with under-floor sensing cable along CHW pipes,1,lot,14842.85,14842.85
+4,"Air-cooled free-cooling chiller, 750 kW at 35 °C ambient",3,pcs,128091.32,384273.96
+5,"Preventive maintenance, 24 months, 4 visits per year",1,lot,23341.36,23341.36
+6,"CRAH unit, 120 kW sensible, EC fans",12,pcs,20385.31,244623.72
+7,Commissioning incl. 8 h integrated heat load test at 100% load,1,lot,12367.08,12367.08
+8,"Pre-insulated steel pipework incl. valves, supports and pressure test",1,lot,178363.39,178363.39
+9,"Critical spares: 1 compressor, 2 fan motors, 1 controller board",1,set,17721.48,17721.48
+10,"Crane hire, lifting and positioning on roof",1,lot,13466.32,13466.32
+11,"Chilled water buffer tank, 20 m3",1,pc,25823.6,25823.6
+12,Plant controller with BACnet/IP integration to existing BMS,1,lot,23862.58,23862.58
+,TOTAL,,,,1014807.71

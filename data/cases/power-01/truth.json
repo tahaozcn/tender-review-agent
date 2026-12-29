@@ -1,0 +1,13 @@
+{
+  "case": "power-01",
+  "tender": "power",
+  "split": "dev",
+  "supplier": "Karaca Endustri",
+  "level": "basic",
+  "defects": {},
+  "traps": {
+    "2.3": "bundle",
+    "3.1": "alt"
+  },
+  "math_error": null
+}

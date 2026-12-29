@@ -1,0 +1,24 @@
+item,description,qty,unit,unit_price,total
+1,"Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",1,lot,9324.9,9324.9
+2,"Inert gas extinguishing system, main + 100% reserve cylinder bank",1,lot,160528.49,160528.49
+3,"IP dome camera, 4 MP, indoor, installed",34,pcs,427.85,14546.9
+4,"Perforated floor tile with adjustable damper, white space",90,pcs,117.2,10548.0
+5,"Option, not in scope of tender: remote monitoring subscription, 12 months",1,lot,3600,3600
+6,"Raised floor, 800 mm, 20 kN/m2, installed, including equipment ramp with handrails at the staging room",620,m2,145.11,89968.2
+7,"Network video recorder and storage, 90 days, motion-triggered recording, all cameras",1,lot,17376.69,17376.69
+8,"Hot aisle containment, self-closing doors at both ends",8,aisles,14652.09,117216.72
+9,"Overhead cable tray, separate copper and fibre compartments",420,m,100.04,42016.8
+10,"Cat 6A S/FTP permanent link incl. patch panel port and label, rows A to E",1200,links,77.09,92508.0
+11,"Mantrap with anti-tailgating detection, data hall entrance",1,pc,32547.17,32547.17
+12,Access-controlled door set with card + biometric reader,18,doors,2805.41,50497.38
+13,"Blanking panel 1U, tool-free",1500,pcs,2.52,3780.0
+14,"OS2 single-mode trunk, 288 fibres, per route, installed, tested both ways by OTDR on every fibre, digital reports handed over",2,routes,30757.08,61514.16
+15,"Double-leaf steel door EI 90, installed",4,pcs,3808.27,15233.08
+16,"IP bullet camera, 4 MP, outdoor, installed",12,pcs,418.1,5017.2
+17,"Aspirating smoke detection: hall, floor void and ceiling void",1,lot,39423.06,39423.06
+18,Project management and documentation,1,lot,12000,12000
+19,"LED lighting 500 lux incl. emergency lighting, 1 h battery",1,lot,36155.47,36155.47
+20,"Perforated floor tile with adjustable damper, spare",30,pcs,114.7,3441.0
+21,Dust-binding epoxy coating of slab below raised floor,1,lot,13458.41,13458.41
+22,"Cat 6A S/FTP permanent link incl. patch panel port and label, rows F to H",620,links,71.16,44119.2
+,TOTAL,,,,874820.83

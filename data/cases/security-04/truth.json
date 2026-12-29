@@ -1,0 +1,15 @@
+{
+  "case": "security-04",
+  "tender": "security",
+  "split": "test",
+  "supplier": "Karaca Endustri",
+  "level": "basic",
+  "defects": {
+    "3.2": "excluded",
+    "4.4": "excluded"
+  },
+  "traps": {
+    "2.2": "alt"
+  },
+  "math_error": "total"
+}

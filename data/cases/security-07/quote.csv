@@ -1,0 +1,13 @@
+item,description,qty,unit,unit_price,total
+1,Access-controlled door set with card + biometric reader,18,doors,2794.47,50300.46
+2,"Aspirating smoke detection: hall, floor void and ceiling void",1,lot,40759.18,40759.18
+3,"Interlocking security portal, single-person passage, DH2 entry",1,pc,34828.03,34828.03
+4,"Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",1,lot,10243.21,10243.21
+5,"Bidirectional OTDR testing of all fibres, digital reports",1,lot,9287.82,9287.82
+6,Door fan room integrity test ISO 14520 incl. sealing of up to three leaks,1,lot,2998.25,2998.25
+7,"Network video recorder and storage, 30 days continuous, all cameras",1,lot,14393.75,14393.75
+8,"Inert gas extinguishing system, main + 100% reserve cylinder bank",1,lot,160696.38,160696.38
+9,Cat 6A S/FTP permanent link incl. patch panel port and label,1920,links,74.92,129461.76
+10,"IP dome camera, 4 MP, installed",46,pcs,397.59,18289.14
+11,"OS2 single-mode trunk, 288 fibres, installed",1,route,32364.79,32364.79
+,TOTAL,,,,503622.77

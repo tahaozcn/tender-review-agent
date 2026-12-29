@@ -1,0 +1,13 @@
+item,description,qty,unit,unit_price,total
+1,Door fan room integrity test ISO 14520 incl. sealing,1,lot,5237.32,5237.32
+2,"Overhead cable tray, separate copper and fibre compartments",350,m,98.67,34534.5
+3,"Network video recorder and storage, 90 days continuous, all cameras",1,lot,26311.34,26311.34
+4,"IP dome camera, 2 MP, installed",46,pcs,258.73,11901.58
+5,Aspirating smoke detection: hall only,1,lot,20811.15,20811.15
+6,Cat 6A S/FTP permanent link incl. patch panel port and label,1920,links,77.43,148665.6
+7,Access-controlled door set with card + biometric reader,14,doors,2515.48,35216.72
+8,"Inert gas extinguishing system, main + 100% reserve cylinder bank",1,lot,168741.56,168741.56
+9,"Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",1,lot,9905.98,9905.98
+10,"Mantrap with anti-tailgating detection, data hall entrance",1,pc,33775.46,33775.46
+11,"OS2 single-mode trunk, 288 fibres, per route, installed, tested both ways by OTDR on every fibre, digital reports handed over",2,routes,32128.15,64256.3
+,TOTAL,,,,559357.51

@@ -1,0 +1,16 @@
+{
+  "case": "security-05",
+  "tender": "security",
+  "split": "test",
+  "supplier": "Nordwind Systems",
+  "level": "basic",
+  "defects": {
+    "2.2": "short",
+    "2.3": "short",
+    "4.2": "short"
+  },
+  "traps": {
+    "4.1": "alt"
+  },
+  "math_error": null
+}

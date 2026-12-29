@@ -1,0 +1,12 @@
+item,description,qty,unit,unit_price,total
+1,"Bidirectional OTDR testing of all fibres, digital reports",1,lot,8858.57,8858.57
+2,"IP dome camera, 4 MP, installed",46,pcs,429.95,19777.7
+3,"Overhead cable tray, separate copper and fibre compartments",420,m,99.7,41874.0
+4,"Inert gas extinguishing system, main + 100% reserve cylinder bank",1,lot,156007.19,156007.19
+5,"Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",1,lot,9668.21,9668.21
+6,"VMS server with disk array sized for a 90-day retention, 24/7 recording of every channel",1,lot,27368.49,27368.49
+7,Access-controlled door set with card + biometric reader,18,doors,2578.65,46415.7
+8,Cat 6A S/FTP permanent link incl. patch panel port and label,1920,links,70.65,135648.0
+9,"Aspirating smoke detection: hall, floor void and ceiling void",1,lot,36377.57,36377.57
+10,"OS2 single-mode trunk, 288 fibres, per route, installed",2,routes,31859.02,63718.04
+,TOTAL,,,,545713.47

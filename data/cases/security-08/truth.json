@@ -1,0 +1,14 @@
+{
+  "case": "security-08",
+  "tender": "security",
+  "split": "test",
+  "supplier": "Delta Saha",
+  "level": "basic",
+  "defects": {},
+  "traps": {
+    "2.2": "alt",
+    "3.4": "alt",
+    "4.3": "bundle"
+  },
+  "math_error": null
+}

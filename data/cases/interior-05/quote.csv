@@ -1,0 +1,24 @@
+item,description,qty,unit,unit_price,total
+1,Final cleaning to ISO 14644-1 class 8 incl. particle report,1,lot,7594.93,7594.93
+2,"Mantrap with anti-tailgating detection, data hall entrance",1,pc,34383.94,34383.94
+3,"Blanking panel 1U, tool-free",1500,pcs,2.37,3555.0
+4,"Cat 6A S/FTP permanent link incl. patch panel port and label, rows F to H",720,links,71.97,51818.4
+5,"Double-leaf steel door EI 60, installed",4,pcs,3032.83,12131.32
+6,"VESDA-type air sampling network for room, raised floor and ceiling plenum",1,lot,39462.25,39462.25
+7,"Inert gas extinguishing system, main + 100% reserve cylinder bank",1,lot,159953.74,159953.74
+8,"Two-component resin sealer on concrete under access floor, prevents dusting",1,lot,13904.33,13904.33
+9,"Hot aisle containment, self-closing doors at both ends",6,aisles,14700.24,88201.44
+10,"Raised floor, 800 mm, 20 kN/m2, installed",620,m2,139.31,86372.2
+11,"Cat 6A S/FTP permanent link incl. patch panel port and label, rows A to E",1200,links,72.44,86928.0
+12,Perforated floor tile with adjustable damper,140,pcs,123.99,17358.6
+13,"OS2 single-mode trunk, 288 fibres, per route, installed",2,routes,30517.52,61035.04
+14,"Network video recorder and storage, 90 days continuous, all cameras",1,lot,28205.73,28205.73
+15,"Bidirectional OTDR testing of all fibres, digital reports",1,lot,9129.58,9129.58
+16,"Option, not in scope of tender: remote monitoring subscription, 12 months",1,lot,3600,3600
+17,"IP dome camera, 4 MP, installed",46,pcs,398.87,18348.02
+18,"Access-controlled door set with card reader, prepared for a biometric module",18,doors,1891.5,34047.0
+19,Door fan room integrity test ISO 14520 incl. sealing,1,lot,5549.01,5549.01
+20,"LED lighting 500 lux incl. emergency lighting, 3 h battery",1,lot,41728.17,41728.17
+21,"Overhead cable tray, separate copper and fibre compartments",420,m,95.68,40185.6
+22,Project management and documentation,1,lot,12000,12000
+,TOTAL,,,,845492.3

@@ -1,0 +1,22 @@
+{
+  "case": "interior-05",
+  "tender": "interior",
+  "split": "test",
+  "supplier": "Karaca Endustri",
+  "level": "hard",
+  "defects": {
+    "5.2": "outdated",
+    "7.1": "outdated",
+    "3.1": "short",
+    "4.4": "excluded",
+    "6.2": "excluded",
+    "8.1": "short",
+    "4.2": "excluded"
+  },
+  "traps": {
+    "2.2": "split",
+    "4.1": "alt",
+    "8.3": "alt"
+  },
+  "math_error": "total"
+}

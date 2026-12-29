@@ -1,0 +1,13 @@
+item,description,qty,unit,unit_price,total
+1,"Inert gas extinguishing system, main + 100% reserve cylinder bank, with ISO 14520 door fan test and sealing of leaks",1,lot,157353.94,157353.94
+2,"OS2 single-mode trunk, 288 fibres, per route, installed",2,routes,30632.85,61265.7
+3,Access-controlled door set with card + biometric reader,18,doors,2587.35,46572.3
+4,"Bidirectional OTDR testing of all fibres, digital reports",1,lot,9142.42,9142.42
+5,"VMS server with disk array sized for a 90-day retention, 24/7 recording of every channel",1,lot,26971.32,26971.32
+6,"Aspirating smoke detection: hall, floor void and ceiling void",1,lot,40309.66,40309.66
+7,"Mantrap with anti-tailgating detection, data hall entrance",1,pc,32721.77,32721.77
+8,"Overhead cable tray, separate copper and fibre compartments",420,m,93.71,39358.2
+9,"IP dome camera, 4 MP, installed",46,pcs,417.69,19213.74
+10,"Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",1,lot,9412.27,9412.27
+11,"Shielded class EA copper channel, terminated at panels, labelled",1920,links,72.55,139296.0
+,TOTAL,,,,581617.32

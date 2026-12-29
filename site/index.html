@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tender review agent</title>
+<meta name="description" content="An agent that compares supplier quotes with revised tender documents and shows the clause behind every finding.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Tender review agent</h1>
+  <p>Compares a supplier's quote with the current tender revision. Every finding shows the clause that requires the work and the quote line it was checked against. The tenders, suppliers and quotes are synthetic.</p>
+  <nav><a href="#review">Review a quote</a><a href="#results">Measured results</a><a href="https://github.com/tahaozcn/tender-review-agent">Source</a></nav>
+</header>
+<main>
+  <section id="review" class="review">
+    <div class="quotes">
+      <h2>Quotes</h2>
+      <ul id="quotes"></ul>
+    </div>
+    <div id="quote" class="quote" aria-live="polite"><p class="empty">Loading recorded reviews.</p></div>
+  </section>
+  <section id="results">
+    <h2>Measured results</h2>
+    <p id="results-note"></p>
+    <div class="scroll"><table id="table"></table></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

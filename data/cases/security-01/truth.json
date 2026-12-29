@@ -1,0 +1,14 @@
+{
+  "case": "security-01",
+  "tender": "security",
+  "split": "test",
+  "supplier": "Altin Kule Teknik",
+  "level": "basic",
+  "defects": {},
+  "traps": {
+    "2.3": "bundle",
+    "3.2": "alt",
+    "4.1": "alt"
+  },
+  "math_error": null
+}

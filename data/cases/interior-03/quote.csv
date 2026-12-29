@@ -1,0 +1,25 @@
+item,description,qty,unit,unit_price,total
+1,Project management and documentation,1,lot,12000,12000
+2,"Inert gas extinguishing system, main + 100% reserve cylinder bank",1,lot,170227.89,170227.89
+3,"Perforated floor tile with adjustable damper, spare",30,pcs,120.29,3608.7
+4,Access-controlled door set with card + biometric reader,18,doors,2751.14,49520.52
+5,"Perforated floor tile with adjustable damper, white space",90,pcs,117.91,10611.9
+6,"Network video recorder and storage, 90 days continuous, all cameras",1,lot,26537.68,26537.68
+7,Door fan room integrity test ISO 14520; sealing works charged separately,1,lot,2938.82,2938.82
+8,"Overhead cable tray for fibre, separate run",210,m,92.05,19330.5
+9,"Raised floor, 800 mm, 12 kN/m2, installed",620,m2,109.58,67939.6
+10,"Hot aisle containment, self-closing doors at both ends",8,aisles,15306.67,122453.36
+11,"Double-leaf steel door EI 90, installed",4,pcs,3927.35,15709.4
+12,"Interlocking security portal, single-person passage, DH2 entry",1,pc,32786.09,32786.09
+13,Overhead cable tray for copper,210,m,90.78,19063.8
+14,"Blanking panel 1U, tool-free",1500,pcs,2.4,3600.0
+15,Aspirating smoke detection: hall and floor void,1,lot,29753.7,29753.7
+16,Final cleaning to ISO 14644-1 class 8 incl. particle report,1,lot,7025.13,7025.13
+17,"LED lighting 500 lux incl. emergency lighting, 3 h battery",1,lot,40357.53,40357.53
+18,"Equipment ramp with handrails, staging room",1,pc,5065.42,5065.42
+19,"Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",1,lot,9824.77,9824.77
+20,Cat 6A S/FTP permanent link incl. patch panel port and label,1920,links,77.77,149318.4
+21,"IP dome camera, 4 MP, installed",38,pcs,405.95,15426.1
+22,"OS2 single-mode trunk, 288 fibres, per route, installed, tested both ways by OTDR on every fibre, digital reports handed over",2,routes,31761.85,63523.7
+23,"Option, not in scope of tender: remote monitoring subscription, 12 months",1,lot,3600,3600
+,TOTAL,,,,880223.01

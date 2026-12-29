@@ -1,0 +1,19 @@
+{
+  "case": "mep-04",
+  "tender": "mep",
+  "split": "dev",
+  "supplier": "Marmara Proses",
+  "level": "hard",
+  "defects": {},
+  "traps": {
+    "2.1": "split",
+    "3.2": "split",
+    "3.3": "split",
+    "7.1": "split",
+    "7.3": "split",
+    "4.2": "bundle",
+    "6.4": "bundle",
+    "7.5": "alt"
+  },
+  "math_error": null
+}

@@ -1,0 +1,17 @@
+{
+  "case": "security-07",
+  "tender": "security",
+  "split": "test",
+  "supplier": "Marmara Proses",
+  "level": "basic",
+  "defects": {
+    "3.4": "short",
+    "4.3": "short",
+    "2.1": "short",
+    "2.4": "missing"
+  },
+  "traps": {
+    "3.2": "alt"
+  },
+  "math_error": "line"
+}

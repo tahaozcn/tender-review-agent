@@ -1,0 +1,15 @@
+{
+  "case": "power-03",
+  "tender": "power",
+  "split": "dev",
+  "supplier": "Altin Kule Teknik",
+  "level": "basic",
+  "defects": {
+    "2.4": "missing",
+    "4.4": "missing"
+  },
+  "traps": {
+    "3.4": "bundle"
+  },
+  "math_error": null
+}

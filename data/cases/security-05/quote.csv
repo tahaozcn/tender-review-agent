@@ -1,0 +1,14 @@
+item,description,qty,unit,unit_price,total
+1,"VESDA-type air sampling network for room, raised floor and ceiling plenum",1,lot,37620.33,37620.33
+2,"OS2 single-mode trunk, 288 fibres, per route, installed",2,routes,32285.53,64571.06
+3,"Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",1,lot,9154.07,9154.07
+4,Door fan room integrity test ISO 14520 incl. sealing,1,lot,5086.71,5086.71
+5,"Network video recorder and storage, 90 days continuous, all cameras",1,lot,27291.01,27291.01
+6,"Overhead cable tray, separate copper and fibre compartments",420,m,100.47,42197.4
+7,Access-controlled door set with card + biometric reader,18,doors,2536.29,45653.22
+8,Cat 6 U/UTP permanent link incl. patch panel port and label,1920,links,47.7,91584.0
+9,"Inert gas extinguishing system, main cylinder bank",1,lot,108907.88,108907.88
+10,"Mantrap with anti-tailgating detection, data hall entrance",1,pc,35532.45,35532.45
+11,"OTDR testing on a 10% sample of fibres, digital reports",1,lot,1999.27,1999.27
+12,"IP dome camera, 4 MP, installed",46,pcs,413.25,19009.5
+,TOTAL,,,,488606.9

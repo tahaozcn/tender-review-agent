@@ -1,0 +1,13 @@
+item,description,qty,unit,unit_price,total
+1,"Preventive maintenance, 24 months, 4 visits per year",1,lot,22603.23,22603.23
+2,Chilled water pump with VSD (2 duty + 1 standby),3,pcs,8879.91,26639.73
+3,Plant controller with BACnet/IP integration to existing BMS,1,lot,23445.57,23445.57
+4,"Pre-insulated steel pipework incl. valves, supports and pressure test",1,lot,198019.62,198019.62
+5,"Air-cooled free-cooling chiller, 750 kW at 38 °C ambient, delivered, craned to the roof and set on steelwork",3,pcs,140121.93,420365.79
+6,"Chilled water buffer tank, 20 m3",1,pc,28309.7,28309.7
+7,"CRAH unit, 120 kW sensible, EC fans",14,pcs,20464.74,286506.36
+8,Water ingress alarm: sense rope below raised floor following all pipe routes,1,lot,14765.54,14765.54
+9,"Low-noise kit per machine: compressor and fan housing, 60 dB(A) @ 10 m",3,sets,16176.29,48528.87
+10,Commissioning incl. 24 h integrated heat load test at 100% load,1,lot,19144.08,19144.08
+11,"Critical spares: 1 compressor, 2 fan motors, 1 controller board",1,set,17556.77,17556.77
+,TOTAL,,,,1095885.26

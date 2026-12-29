@@ -1,0 +1,3017 @@
+{
+ "run": {
+  "method": "agent",
+  "model": "claude-haiku-5-5",
+  "date": "2026-12-22"
+ },
+ "quotes": [
+  {
+   "name": "interior-01",
+   "supplier": "Nordwind Systems",
+   "tender": "interior",
+   "planted": {
+    "1.2": "short",
+    "2.2": "short",
+    "3.1": "short",
+    "4.2": "excluded",
+    "5.2": "short",
+    "6.1": "short",
+    "8.2": "short"
+   },
+   "clauses": {
+    "1.1": "The works cover the passive network, access control, video surveillance and fire protection of Data Hall 2 and its two meet-me rooms.",
+    "1.2": "The offer shall remain valid for 90 days from the submission date.",
+    "1.3": "Racks, active network equipment and servers will be supplied and installed by the Employer.",
+    "2.1": "Supply and install 288 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "2.2": "Supply and install 1,920 Cat 6A shielded copper links, including patch panels and labelling.",
+    "2.3": "Test every fibre with an OTDR in both directions and hand over the test reports in digital form.",
+    "2.4": "Install overhead cable trays separating copper and fibre, with a total length of 420 m.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+    "3.2": "Provide one (1) anti-tailgating mantrap at the entrance of the data hall.",
+    "3.3": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+    "3.4": "Provide video storage for 90 days of continuous recording from all cameras.",
+    "4.1": "Install a very early smoke detection system (aspirating type) covering the hall, the floor void and the ceiling void.",
+    "4.2": "Install an inert gas extinguishing system for the data hall, including a reserve cylinder bank of the same size as the main bank.",
+    "4.3": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+    "4.4": "Connect all fire and security alarms to the Employer's monitoring platform over an open, documented protocol.",
+    "4.5": "Portable fire extinguishers will be supplied by the Employer.",
+    "5.1": "The fit-out covers the white space of Data Hall 2 and the staging room next to it.",
+    "5.2": "The Contractor shall provide a performance bond of 10% of the contract value, valid until provisional acceptance.",
+    "6.1": "Supply and install 620 m2 of raised floor, 800 mm high, with a uniform load capacity of 20 kN/m2.",
+    "6.2": "Provide one (1) equipment ramp with handrails at the entrance of the staging room.",
+    "6.3": "Supply 140 perforated floor tiles with adjustable dampers.",
+    "7.1": "Supply and install hot aisle containment for eight (8) aisles, with self-closing doors at both ends of each aisle.",
+    "7.2": "Supply 1,500 blanking panels, 1U, tool-free mounting.",
+    "8.1": "Supply and install four (4) double-leaf steel doors with fire rating EI 90.",
+    "8.2": "Install LED lighting at 500 lux, with emergency lighting that runs for three (3) hours on battery.",
+    "8.3": "Seal the concrete slab under the raised floor with a dust-binding epoxy coating.",
+    "8.4": "Clean the finished hall to ISO 14644-1 class 8 and hand over a particle measurement report.",
+    "8.5": "Signage and floor markings will be done by the Employer."
+   },
+   "before": {
+    "1.2": "The offer shall remain valid for 60 days from the submission date.",
+    "2.1": "Supply and install 144 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers.",
+    "3.3": "Supply and install 38 IP cameras with a resolution of at least 4 MP.",
+    "4.5": "Supply 24 portable CO2 fire extinguishers with wall brackets.",
+    "5.2": "The Contractor shall provide a performance bond of 5% of the contract value, valid until provisional acceptance.",
+    "6.1": "Supply and install 560 m2 of raised floor, 800 mm high, with a uniform load capacity of 20 kN/m2.",
+    "7.1": "Supply and install hot aisle containment for six (6) aisles, with self-closing doors at both ends of each aisle.",
+    "8.5": "Supply and install signage and floor markings."
+   },
+   "lines": [
+    {
+     "id": "Q1",
+     "text": "IP bullet camera, 4 MP, outdoor, installed",
+     "amount": "12 pcs"
+    },
+    {
+     "id": "Q2",
+     "text": "Bidirectional OTDR testing of all fibres, digital reports",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q3",
+     "text": "Final cleaning to ISO 14644-1 class 8 incl. particle report",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q4",
+     "text": "IP dome camera, 4 MP, indoor, installed",
+     "amount": "34 pcs"
+    },
+    {
+     "id": "Q5",
+     "text": "Raised floor, 800 mm, 20 kN/m2, white space, installed",
+     "amount": "480 m2"
+    },
+    {
+     "id": "Q6",
+     "text": "LED lighting 500 lux incl. emergency lighting, 1 h battery",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q7",
+     "text": "Cat 6A S/FTP permanent link incl. patch panel port and label, rows A to E",
+     "amount": "1200 links"
+    },
+    {
+     "id": "Q8",
+     "text": "Blanking panel 1U, tool-free",
+     "amount": "1500 pcs"
+    },
+    {
+     "id": "Q9",
+     "text": "Overhead cable tray for fibre, separate run",
+     "amount": "210 m"
+    },
+    {
+     "id": "Q10",
+     "text": "OS2 single-mode trunk, 288 fibres, per route, installed",
+     "amount": "2 routes"
+    },
+    {
+     "id": "Q11",
+     "text": "Mantrap with anti-tailgating detection, data hall entrance",
+     "amount": "1 pc"
+    },
+    {
+     "id": "Q12",
+     "text": "Project management and documentation",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q13",
+     "text": "Network video recorder and storage, 90 days continuous, all cameras",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q14",
+     "text": "Raised floor, 800 mm, 20 kN/m2, staging room, installed",
+     "amount": "100 m2"
+    },
+    {
+     "id": "Q15",
+     "text": "Door fan room integrity test ISO 14520 incl. sealing",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q16",
+     "text": "Dust-binding epoxy coating of slab below raised floor",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q17",
+     "text": "Option, not in scope of tender: remote monitoring subscription, 12 months",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q18",
+     "text": "Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q19",
+     "text": "Cat 6A S/FTP permanent link incl. patch panel port and label, rows F to H",
+     "amount": "620 links"
+    },
+    {
+     "id": "Q20",
+     "text": "Inert gas extinguishing system, main + 100% reserve cylinder bank",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q21",
+     "text": "Aspirating smoke detection: hall, floor void and ceiling void",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q22",
+     "text": "Double-leaf steel door EI 90, installed",
+     "amount": "4 pcs"
+    },
+    {
+     "id": "Q23",
+     "text": "Equipment ramp with handrails, staging room",
+     "amount": "1 pc"
+    },
+    {
+     "id": "Q24",
+     "text": "Overhead cable tray for copper",
+     "amount": "210 m"
+    },
+    {
+     "id": "Q25",
+     "text": "HAC enclosure per corridor: roof panels, two auto-closing door sets (front and rear)",
+     "amount": "8 sets"
+    },
+    {
+     "id": "Q26",
+     "text": "Perforated floor tile with adjustable damper",
+     "amount": "140 pcs"
+    },
+    {
+     "id": "Q27",
+     "text": "Access-controlled door set with card reader, prepared for a biometric module",
+     "amount": "18 doors"
+    },
+    {
+     "id": "N1",
+     "text": "Offer validity: 90 days from submission, except for copper cabling prices, which hold for 30 days.",
+     "amount": ""
+    },
+    {
+     "id": "N2",
+     "text": "Prices are in EUR and exclude VAT.",
+     "amount": ""
+    },
+    {
+     "id": "N3",
+     "text": "Performance bond: 10% of the contract value, valid for 60 days from the order date.",
+     "amount": ""
+    },
+    {
+     "id": "N4",
+     "text": "Meals and accommodation for the client's staff are not included.",
+     "amount": ""
+    },
+    {
+     "id": "N5",
+     "text": "The reserve cylinder bank is quoted as an option and is not part of the total.",
+     "amount": ""
+    },
+    {
+     "id": "N6",
+     "text": "Payment: 30% advance, balance against progress.",
+     "amount": ""
+    },
+    {
+     "id": "N7",
+     "text": "Import duties outside Türkiye are not included.",
+     "amount": ""
+    }
+   ],
+   "stated_total": "889536.97",
+   "findings": [
+    {
+     "clause": "1.2",
+     "status": "short",
+     "clause_evidence": "The offer shall remain valid for 90 days from the submission date.",
+     "quote_lines": [
+      "N1"
+     ],
+     "explanation": "N1 gives 90 days overall but limits copper cabling prices to 30 days, which is shorter than the 90 days required."
+    },
+    {
+     "clause": "2.2",
+     "status": "short",
+     "clause_evidence": "Supply and install 1,920 Cat 6A shielded copper links, including patch panels and labelling.",
+     "quote_lines": [
+      "Q7",
+      "Q19"
+     ],
+     "explanation": "Q7 gives 1,200 links and Q19 gives 620 links, a total of 1,820, which is 100 links short of 1,920."
+    },
+    {
+     "clause": "3.1",
+     "status": "short",
+     "clause_evidence": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+     "quote_lines": [
+      "Q27"
+     ],
+     "explanation": "Q27 covers 18 doors with card readers only 'prepared for a biometric module'; the fingerprint or face verification is not supplied."
+    },
+    {
+     "clause": "4.2",
+     "status": "excluded",
+     "clause_evidence": "Install an inert gas extinguishing system for the data hall, including a reserve cylinder bank of the same size as the main bank.",
+     "quote_lines": [
+      "Q20",
+      "N5"
+     ],
+     "explanation": "Q20 names a reserve bank, but N5 states the reserve cylinder bank is an option and not part of the total, so it is not included in the offer."
+    },
+    {
+     "clause": "5.2",
+     "status": "short",
+     "clause_evidence": "The Contractor shall provide a performance bond of 10% of the contract value, valid until provisional acceptance.",
+     "quote_lines": [
+      "N3"
+     ],
+     "explanation": "N3 offers the 10% bond but valid for 60 days from the order date, not until provisional acceptance."
+    },
+    {
+     "clause": "6.1",
+     "status": "short",
+     "clause_evidence": "Supply and install 620 m2 of raised floor, 800 mm high, with a uniform load capacity of 20 kN/m2.",
+     "quote_lines": [
+      "Q5",
+      "Q14"
+     ],
+     "explanation": "Q5 (480 m2) and Q14 (100 m2) total 580 m2, which is 40 m2 less than the 620 m2 required."
+    },
+    {
+     "clause": "8.2",
+     "status": "short",
+     "clause_evidence": "Install LED lighting at 500 lux, with emergency lighting that runs for three (3) hours on battery.",
+     "quote_lines": [
+      "Q6"
+     ],
+     "explanation": "Q6 gives LED lighting at 500 lux but emergency lighting for 1 hour on battery, not the 3 hours required."
+    }
+   ],
+   "unresolved": [],
+   "arithmetic": {
+    "errors": [],
+    "corrected_total": "889536.97"
+   },
+   "rejections": 0,
+   "seconds": 22.794041415967513,
+   "cost_usd": 0.003730065
+  },
+  {
+   "name": "interior-02",
+   "supplier": "Altin Kule Teknik",
+   "tender": "interior",
+   "planted": {
+    "2.1": "excluded",
+    "3.3": "short",
+    "3.4": "short",
+    "7.1": "short",
+    "8.1": "short",
+    "8.4": "excluded"
+   },
+   "clauses": {
+    "1.1": "The works cover the passive network, access control, video surveillance and fire protection of Data Hall 2 and its two meet-me rooms.",
+    "1.2": "The offer shall remain valid for 90 days from the submission date.",
+    "1.3": "Racks, active network equipment and servers will be supplied and installed by the Employer.",
+    "2.1": "Supply and install 288 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "2.2": "Supply and install 1,920 Cat 6A shielded copper links, including patch panels and labelling.",
+    "2.3": "Test every fibre with an OTDR in both directions and hand over the test reports in digital form.",
+    "2.4": "Install overhead cable trays separating copper and fibre, with a total length of 420 m.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+    "3.2": "Provide one (1) anti-tailgating mantrap at the entrance of the data hall.",
+    "3.3": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+    "3.4": "Provide video storage for 90 days of continuous recording from all cameras.",
+    "4.1": "Install a very early smoke detection system (aspirating type) covering the hall, the floor void and the ceiling void.",
+    "4.2": "Install an inert gas extinguishing system for the data hall, including a reserve cylinder bank of the same size as the main bank.",
+    "4.3": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+    "4.4": "Connect all fire and security alarms to the Employer's monitoring platform over an open, documented protocol.",
+    "4.5": "Portable fire extinguishers will be supplied by the Employer.",
+    "5.1": "The fit-out covers the white space of Data Hall 2 and the staging room next to it.",
+    "5.2": "The Contractor shall provide a performance bond of 10% of the contract value, valid until provisional acceptance.",
+    "6.1": "Supply and install 620 m2 of raised floor, 800 mm high, with a uniform load capacity of 20 kN/m2.",
+    "6.2": "Provide one (1) equipment ramp with handrails at the entrance of the staging room.",
+    "6.3": "Supply 140 perforated floor tiles with adjustable dampers.",
+    "7.1": "Supply and install hot aisle containment for eight (8) aisles, with self-closing doors at both ends of each aisle.",
+    "7.2": "Supply 1,500 blanking panels, 1U, tool-free mounting.",
+    "8.1": "Supply and install four (4) double-leaf steel doors with fire rating EI 90.",
+    "8.2": "Install LED lighting at 500 lux, with emergency lighting that runs for three (3) hours on battery.",
+    "8.3": "Seal the concrete slab under the raised floor with a dust-binding epoxy coating.",
+    "8.4": "Clean the finished hall to ISO 14644-1 class 8 and hand over a particle measurement report.",
+    "8.5": "Signage and floor markings will be done by the Employer."
+   },
+   "before": {
+    "1.2": "The offer shall remain valid for 60 days from the submission date.",
+    "2.1": "Supply and install 144 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers.",
+    "3.3": "Supply and install 38 IP cameras with a resolution of at least 4 MP.",
+    "4.5": "Supply 24 portable CO2 fire extinguishers with wall brackets.",
+    "5.2": "The Contractor shall provide a performance bond of 5% of the contract value, valid until provisional acceptance.",
+    "6.1": "Supply and install 560 m2 of raised floor, 800 mm high, with a uniform load capacity of 20 kN/m2.",
+    "7.1": "Supply and install hot aisle containment for six (6) aisles, with self-closing doors at both ends of each aisle.",
+    "8.5": "Supply and install signage and floor markings."
+   },
+   "lines": [
+    {
+     "id": "Q1",
+     "text": "Option, not in scope of tender: remote monitoring subscription, 12 months",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q2",
+     "text": "Raised floor, 800 mm, 20 kN/m2, staging room, installed",
+     "amount": "140 m2"
+    },
+    {
+     "id": "Q3",
+     "text": "Network video recorder and storage, 90 days, motion-triggered recording, all cameras",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q4",
+     "text": "Dust-binding epoxy coating of slab below raised floor",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q5",
+     "text": "Equipment ramp with handrails, staging room",
+     "amount": "1 pc"
+    },
+    {
+     "id": "Q6",
+     "text": "Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q7",
+     "text": "Cat 6A S/FTP permanent link incl. patch panel port and label, rows F to H",
+     "amount": "720 links"
+    },
+    {
+     "id": "Q8",
+     "text": "Perforated floor tile with adjustable damper",
+     "amount": "140 pcs"
+    },
+    {
+     "id": "Q9",
+     "text": "Final cleaning to ISO 14644-1 class 8 incl. particle report",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q10",
+     "text": "Bidirectional OTDR testing of all fibres, digital reports",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q11",
+     "text": "Overhead cable tray, separate copper and fibre compartments",
+     "amount": "420 m"
+    },
+    {
+     "id": "Q12",
+     "text": "Project management and documentation",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q13",
+     "text": "IP bullet camera, 4 MP, outdoor, installed",
+     "amount": "12 pcs"
+    },
+    {
+     "id": "Q14",
+     "text": "Mantrap with anti-tailgating detection, data hall entrance",
+     "amount": "1 pc"
+    },
+    {
+     "id": "Q15",
+     "text": "Cat 6A S/FTP permanent link incl. patch panel port and label, rows A to E",
+     "amount": "1200 links"
+    },
+    {
+     "id": "Q16",
+     "text": "Double-leaf steel door EI 60, installed",
+     "amount": "4 pcs"
+    },
+    {
+     "id": "Q17",
+     "text": "Access-controlled door set with card + biometric reader",
+     "amount": "18 doors"
+    },
+    {
+     "id": "Q18",
+     "text": "IP dome camera, 4 MP, indoor, installed",
+     "amount": "30 pcs"
+    },
+    {
+     "id": "Q19",
+     "text": "LED lighting 500 lux incl. emergency lighting, 3 h battery",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q20",
+     "text": "Hot aisle containment, self-closing door at one end, fixed panel at the other",
+     "amount": "8 aisles"
+    },
+    {
+     "id": "Q21",
+     "text": "Raised floor, 800 mm, 20 kN/m2, white space, installed",
+     "amount": "480 m2"
+    },
+    {
+     "id": "Q22",
+     "text": "OS2 single-mode trunk, 288 fibres, per route, installed",
+     "amount": "2 routes"
+    },
+    {
+     "id": "Q23",
+     "text": "Aspirating smoke detection: hall, floor void and ceiling void",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q24",
+     "text": "Inert gas extinguishing system, main + 100% reserve cylinder bank, with ISO 14520 door fan test and sealing of leaks",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q25",
+     "text": "Blanking panel 1U, tool-free",
+     "amount": "1500 pcs"
+    },
+    {
+     "id": "N1",
+     "text": "The second trunk route is not included in the price.",
+     "amount": ""
+    },
+    {
+     "id": "N2",
+     "text": "Prices are in EUR and exclude VAT.",
+     "amount": ""
+    },
+    {
+     "id": "N3",
+     "text": "Offer validity: 90 days from submission.",
+     "amount": ""
+    },
+    {
+     "id": "N4",
+     "text": "Import duties outside Türkiye are not included.",
+     "amount": ""
+    },
+    {
+     "id": "N5",
+     "text": "Particle measurements are to be arranged by the client.",
+     "amount": ""
+    },
+    {
+     "id": "N6",
+     "text": "Payment: 30% advance, balance against progress.",
+     "amount": ""
+    },
+    {
+     "id": "N7",
+     "text": "Meals and accommodation for the client's staff are not included.",
+     "amount": ""
+    },
+    {
+     "id": "N8",
+     "text": "Performance bond: 10% of the contract value, valid until provisional acceptance.",
+     "amount": ""
+    }
+   ],
+   "stated_total": "895449.0",
+   "findings": [
+    {
+     "clause": "2.1",
+     "status": "excluded",
+     "clause_evidence": "Supply and install 288 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+     "quote_lines": [
+      "Q22",
+      "N1"
+     ],
+     "explanation": "Q22 offers two 288-fibre routes, but note N1 states the second trunk route is not included in the price, so that work is excluded."
+    },
+    {
+     "clause": "3.3",
+     "status": "short",
+     "clause_evidence": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+     "quote_lines": [
+      "Q13",
+      "Q18"
+     ],
+     "explanation": "The quote gives 12 outdoor and 30 indoor 4 MP cameras, a total of 42, which is 4 fewer than the 46 required."
+    },
+    {
+     "clause": "3.4",
+     "status": "short",
+     "clause_evidence": "Provide video storage for 90 days of continuous recording from all cameras.",
+     "quote_lines": [
+      "Q3"
+     ],
+     "explanation": "Q3 offers 90 days of storage but with motion-triggered recording, not continuous recording as required."
+    },
+    {
+     "clause": "7.1",
+     "status": "short",
+     "clause_evidence": "Supply and install hot aisle containment for eight (8) aisles, with self-closing doors at both ends of each aisle.",
+     "quote_lines": [
+      "Q20"
+     ],
+     "explanation": "Q20 gives 8 aisles but only one self-closing door per aisle, with a fixed panel at the other end, so the doors at both ends are not provided."
+    },
+    {
+     "clause": "8.1",
+     "status": "short",
+     "clause_evidence": "Supply and install four (4) double-leaf steel doors with fire rating EI 90.",
+     "quote_lines": [
+      "Q16"
+     ],
+     "explanation": "The quote offers four double-leaf steel doors but rated EI 60, below the EI 90 required."
+    },
+    {
+     "clause": "8.4",
+     "status": "excluded",
+     "clause_evidence": "Clean the finished hall to ISO 14644-1 class 8 and hand over a particle measurement report.",
+     "quote_lines": [
+      "Q9",
+      "N5"
+     ],
+     "explanation": "Q9 includes cleaning and a particle report, but N5 says particle measurements are to be arranged by the client, so the measurement report is excluded."
+    }
+   ],
+   "unresolved": [],
+   "arithmetic": {
+    "errors": [
+     {
+      "line": "Q25",
+      "stated": "3105.0",
+      "expected": "3450.00"
+     }
+    ],
+    "corrected_total": "895794.00"
+   },
+   "rejections": 0,
+   "seconds": 21.48267187498277,
+   "cost_usd": 0.0036621250000000004
+  },
+  {
+   "name": "interior-03",
+   "supplier": "Marmara Proses",
+   "tender": "interior",
+   "planted": {
+    "4.1": "short",
+    "4.3": "excluded",
+    "6.1": "short",
+    "6.3": "short",
+    "8.3": "missing",
+    "3.3": "outdated",
+    "8.2": "excluded"
+   },
+   "clauses": {
+    "1.1": "The works cover the passive network, access control, video surveillance and fire protection of Data Hall 2 and its two meet-me rooms.",
+    "1.2": "The offer shall remain valid for 90 days from the submission date.",
+    "1.3": "Racks, active network equipment and servers will be supplied and installed by the Employer.",
+    "2.1": "Supply and install 288 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "2.2": "Supply and install 1,920 Cat 6A shielded copper links, including patch panels and labelling.",
+    "2.3": "Test every fibre with an OTDR in both directions and hand over the test reports in digital form.",
+    "2.4": "Install overhead cable trays separating copper and fibre, with a total length of 420 m.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+    "3.2": "Provide one (1) anti-tailgating mantrap at the entrance of the data hall.",
+    "3.3": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+    "3.4": "Provide video storage for 90 days of continuous recording from all cameras.",
+    "4.1": "Install a very early smoke detection system (aspirating type) covering the hall, the floor void and the ceiling void.",
+    "4.2": "Install an inert gas extinguishing system for the data hall, including a reserve cylinder bank of the same size as the main bank.",
+    "4.3": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+    "4.4": "Connect all fire and security alarms to the Employer's monitoring platform over an open, documented protocol.",
+    "4.5": "Portable fire extinguishers will be supplied by the Employer.",
+    "5.1": "The fit-out covers the white space of Data Hall 2 and the staging room next to it.",
+    "5.2": "The Contractor shall provide a performance bond of 10% of the contract value, valid until provisional acceptance.",
+    "6.1": "Supply and install 620 m2 of raised floor, 800 mm high, with a uniform load capacity of 20 kN/m2.",
+    "6.2": "Provide one (1) equipment ramp with handrails at the entrance of the staging room.",
+    "6.3": "Supply 140 perforated floor tiles with adjustable dampers.",
+    "7.1": "Supply and install hot aisle containment for eight (8) aisles, with self-closing doors at both ends of each aisle.",
+    "7.2": "Supply 1,500 blanking panels, 1U, tool-free mounting.",
+    "8.1": "Supply and install four (4) double-leaf steel doors with fire rating EI 90.",
+    "8.2": "Install LED lighting at 500 lux, with emergency lighting that runs for three (3) hours on battery.",
+    "8.3": "Seal the concrete slab under the raised floor with a dust-binding epoxy coating.",
+    "8.4": "Clean the finished hall to ISO 14644-1 class 8 and hand over a particle measurement report.",
+    "8.5": "Signage and floor markings will be done by the Employer."
+   },
+   "before": {
+    "1.2": "The offer shall remain valid for 60 days from the submission date.",
+    "2.1": "Supply and install 144 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers.",
+    "3.3": "Supply and install 38 IP cameras with a resolution of at least 4 MP.",
+    "4.5": "Supply 24 portable CO2 fire extinguishers with wall brackets.",
+    "5.2": "The Contractor shall provide a performance bond of 5% of the contract value, valid until provisional acceptance.",
+    "6.1": "Supply and install 560 m2 of raised floor, 800 mm high, with a uniform load capacity of 20 kN/m2.",
+    "7.1": "Supply and install hot aisle containment for six (6) aisles, with self-closing doors at both ends of each aisle.",
+    "8.5": "Supply and install signage and floor markings."
+   },
+   "lines": [
+    {
+     "id": "Q1",
+     "text": "Project management and documentation",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q2",
+     "text": "Inert gas extinguishing system, main + 100% reserve cylinder bank",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q3",
+     "text": "Perforated floor tile with adjustable damper, spare",
+     "amount": "30 pcs"
+    },
+    {
+     "id": "Q4",
+     "text": "Access-controlled door set with card + biometric reader",
+     "amount": "18 doors"
+    },
+    {
+     "id": "Q5",
+     "text": "Perforated floor tile with adjustable damper, white space",
+     "amount": "90 pcs"
+    },
+    {
+     "id": "Q6",
+     "text": "Network video recorder and storage, 90 days continuous, all cameras",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q7",
+     "text": "Door fan room integrity test ISO 14520; sealing works charged separately",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q8",
+     "text": "Overhead cable tray for fibre, separate run",
+     "amount": "210 m"
+    },
+    {
+     "id": "Q9",
+     "text": "Raised floor, 800 mm, 12 kN/m2, installed",
+     "amount": "620 m2"
+    },
+    {
+     "id": "Q10",
+     "text": "Hot aisle containment, self-closing doors at both ends",
+     "amount": "8 aisles"
+    },
+    {
+     "id": "Q11",
+     "text": "Double-leaf steel door EI 90, installed",
+     "amount": "4 pcs"
+    },
+    {
+     "id": "Q12",
+     "text": "Interlocking security portal, single-person passage, DH2 entry",
+     "amount": "1 pc"
+    },
+    {
+     "id": "Q13",
+     "text": "Overhead cable tray for copper",
+     "amount": "210 m"
+    },
+    {
+     "id": "Q14",
+     "text": "Blanking panel 1U, tool-free",
+     "amount": "1500 pcs"
+    },
+    {
+     "id": "Q15",
+     "text": "Aspirating smoke detection: hall and floor void",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q16",
+     "text": "Final cleaning to ISO 14644-1 class 8 incl. particle report",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q17",
+     "text": "LED lighting 500 lux incl. emergency lighting, 3 h battery",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q18",
+     "text": "Equipment ramp with handrails, staging room",
+     "amount": "1 pc"
+    },
+    {
+     "id": "Q19",
+     "text": "Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q20",
+     "text": "Cat 6A S/FTP permanent link incl. patch panel port and label",
+     "amount": "1920 links"
+    },
+    {
+     "id": "Q21",
+     "text": "IP dome camera, 4 MP, installed",
+     "amount": "38 pcs"
+    },
+    {
+     "id": "Q22",
+     "text": "OS2 single-mode trunk, 288 fibres, per route, installed, tested both ways by OTDR on every fibre, digital reports handed over",
+     "amount": "2 routes"
+    },
+    {
+     "id": "Q23",
+     "text": "Option, not in scope of tender: remote monitoring subscription, 12 months",
+     "amount": "1 lot"
+    },
+    {
+     "id": "N1",
+     "text": "Emergency lighting is not part of our offer.",
+     "amount": ""
+    },
+    {
+     "id": "N2",
+     "text": "Offer validity: 90 days from submission.",
+     "amount": ""
+    },
+    {
+     "id": "N3",
+     "text": "Performance bond: 10% of the contract value, valid until provisional acceptance.",
+     "amount": ""
+    },
+    {
+     "id": "N4",
+     "text": "Payment: 30% advance, balance against progress.",
+     "amount": ""
+    },
+    {
+     "id": "N5",
+     "text": "Meals and accommodation for the client's staff are not included.",
+     "amount": ""
+    },
+    {
+     "id": "N6",
+     "text": "Import duties outside Türkiye are not included.",
+     "amount": ""
+    },
+    {
+     "id": "N7",
+     "text": "Prices are in EUR and exclude VAT.",
+     "amount": ""
+    }
+   ],
+   "stated_total": "880223.01",
+   "findings": [
+    {
+     "clause": "3.3",
+     "status": "outdated",
+     "clause_evidence": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+     "quote_lines": [
+      "Q21"
+     ],
+     "explanation": "The quote offers 38 cameras, which is the previous revision's count; the current revision requires 46."
+    },
+    {
+     "clause": "4.1",
+     "status": "short",
+     "clause_evidence": "Install a very early smoke detection system (aspirating type) covering the hall, the floor void and the ceiling void.",
+     "quote_lines": [
+      "Q15"
+     ],
+     "explanation": "Q15 covers the hall and floor void only; the ceiling void is not included."
+    },
+    {
+     "clause": "4.3",
+     "status": "excluded",
+     "clause_evidence": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+     "quote_lines": [
+      "Q7"
+     ],
+     "explanation": "The door fan test is included, but Q7 states sealing works are charged separately, so the leak sealing the clause requires is not in the offer."
+    },
+    {
+     "clause": "6.1",
+     "status": "short",
+     "clause_evidence": "Supply and install 620 m2 of raised floor, 800 mm high, with a uniform load capacity of 20 kN/m2.",
+     "quote_lines": [
+      "Q9"
+     ],
+     "explanation": "Area and height match, but Q9 offers a 12 kN/m2 load rating instead of the required 20 kN/m2."
+    },
+    {
+     "clause": "6.3",
+     "status": "short",
+     "clause_evidence": "Supply 140 perforated floor tiles with adjustable dampers.",
+     "quote_lines": [
+      "Q3",
+      "Q5"
+     ],
+     "explanation": "Q3 (30 spare) and Q5 (90 white space) total 120 tiles, which is 20 fewer than the 140 required."
+    },
+    {
+     "clause": "8.2",
+     "status": "excluded",
+     "clause_evidence": "Install LED lighting at 500 lux, with emergency lighting that runs for three (3) hours on battery.",
+     "quote_lines": [
+      "Q17",
+      "N1"
+     ],
+     "explanation": "Q17 appears to include 3 h emergency lighting, but note N1 states emergency lighting is not part of the offer, so that part is excluded."
+    },
+    {
+     "clause": "8.3",
+     "status": "missing",
+     "clause_evidence": "Seal the concrete slab under the raised floor with a dust-binding epoxy coating.",
+     "quote_lines": [],
+     "explanation": "No quote line offers the epoxy slab sealing and no note excludes it."
+    }
+   ],
+   "unresolved": [],
+   "arithmetic": {
+    "errors": [],
+    "corrected_total": "880223.01"
+   },
+   "rejections": 0,
+   "seconds": 21.29566916602198,
+   "cost_usd": 0.003609035
+  },
+  {
+   "name": "interior-04",
+   "supplier": "Delta Saha",
+   "tender": "interior",
+   "planted": {},
+   "clauses": {
+    "1.1": "The works cover the passive network, access control, video surveillance and fire protection of Data Hall 2 and its two meet-me rooms.",
+    "1.2": "The offer shall remain valid for 90 days from the submission date.",
+    "1.3": "Racks, active network equipment and servers will be supplied and installed by the Employer.",
+    "2.1": "Supply and install 288 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "2.2": "Supply and install 1,920 Cat 6A shielded copper links, including patch panels and labelling.",
+    "2.3": "Test every fibre with an OTDR in both directions and hand over the test reports in digital form.",
+    "2.4": "Install overhead cable trays separating copper and fibre, with a total length of 420 m.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+    "3.2": "Provide one (1) anti-tailgating mantrap at the entrance of the data hall.",
+    "3.3": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+    "3.4": "Provide video storage for 90 days of continuous recording from all cameras.",
+    "4.1": "Install a very early smoke detection system (aspirating type) covering the hall, the floor void and the ceiling void.",
+    "4.2": "Install an inert gas extinguishing system for the data hall, including a reserve cylinder bank of the same size as the main bank.",
+    "4.3": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+    "4.4": "Connect all fire and security alarms to the Employer's monitoring platform over an open, documented protocol.",
+    "4.5": "Portable fire extinguishers will be supplied by the Employer.",
+    "5.1": "The fit-out covers the white space of Data Hall 2 and the staging room next to it.",
+    "5.2": "The Contractor shall provide a performance bond of 10% of the contract value, valid until provisional acceptance.",
+    "6.1": "Supply and install 620 m2 of raised floor, 800 mm high, with a uniform load capacity of 20 kN/m2.",
+    "6.2": "Provide one (1) equipment ramp with handrails at the entrance of the staging room.",
+    "6.3": "Supply 140 perforated floor tiles with adjustable dampers.",
+    "7.1": "Supply and install hot aisle containment for eight (8) aisles, with self-closing doors at both ends of each aisle.",
+    "7.2": "Supply 1,500 blanking panels, 1U, tool-free mounting.",
+    "8.1": "Supply and install four (4) double-leaf steel doors with fire rating EI 90.",
+    "8.2": "Install LED lighting at 500 lux, with emergency lighting that runs for three (3) hours on battery.",
+    "8.3": "Seal the concrete slab under the raised floor with a dust-binding epoxy coating.",
+    "8.4": "Clean the finished hall to ISO 14644-1 class 8 and hand over a particle measurement report.",
+    "8.5": "Signage and floor markings will be done by the Employer."
+   },
+   "before": {
+    "1.2": "The offer shall remain valid for 60 days from the submission date.",
+    "2.1": "Supply and install 144 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers.",
+    "3.3": "Supply and install 38 IP cameras with a resolution of at least 4 MP.",
+    "4.5": "Supply 24 portable CO2 fire extinguishers with wall brackets.",
+    "5.2": "The Contractor shall provide a performance bond of 5% of the contract value, valid until provisional acceptance.",
+    "6.1": "Supply and install 560 m2 of raised floor, 800 mm high, with a uniform load capacity of 20 kN/m2.",
+    "7.1": "Supply and install hot aisle containment for six (6) aisles, with self-closing doors at both ends of each aisle.",
+    "8.5": "Supply and install signage and floor markings."
+   },
+   "lines": [
+    {
+     "id": "Q1",
+     "text": "Cat 6A S/FTP permanent link incl. patch panel port and label, rows F to H",
+     "amount": "720 links"
+    },
+    {
+     "id": "Q2",
+     "text": "Cat 6A S/FTP permanent link incl. patch panel port and label, rows A to E",
+     "amount": "1200 links"
+    },
+    {
+     "id": "Q3",
+     "text": "Mantrap with anti-tailgating detection, data hall entrance",
+     "amount": "1 pc"
+    },
+    {
+     "id": "Q4",
+     "text": "Project management and documentation",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q5",
+     "text": "Raised floor, 800 mm, 20 kN/m2, white space, installed",
+     "amount": "480 m2"
+    },
+    {
+     "id": "Q6",
+     "text": "Access-controlled door set with card + biometric reader",
+     "amount": "18 doors"
+    },
+    {
+     "id": "Q7",
+     "text": "Bidirectional OTDR testing of all fibres, digital reports",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q8",
+     "text": "OS2 single-mode trunk, 288 fibres, per route, installed",
+     "amount": "2 routes"
+    },
+    {
+     "id": "Q9",
+     "text": "Final cleaning to ISO 14644-1 class 8 incl. particle report",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q10",
+     "text": "Aspirating smoke detection: hall, floor void and ceiling void",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q11",
+     "text": "Double-leaf steel door EI 90, installed",
+     "amount": "4 pcs"
+    },
+    {
+     "id": "Q12",
+     "text": "Overhead cable tray for fibre, separate run",
+     "amount": "210 m"
+    },
+    {
+     "id": "Q13",
+     "text": "Blanking panel 1U, tool-free",
+     "amount": "1500 pcs"
+    },
+    {
+     "id": "Q14",
+     "text": "Equipment ramp with handrails, staging room",
+     "amount": "1 pc"
+    },
+    {
+     "id": "Q15",
+     "text": "Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q16",
+     "text": "IP dome camera, 4 MP, indoor, installed",
+     "amount": "34 pcs"
+    },
+    {
+     "id": "Q17",
+     "text": "Raised floor, 800 mm, 20 kN/m2, staging room, installed",
+     "amount": "140 m2"
+    },
+    {
+     "id": "Q18",
+     "text": "Inert gas extinguishing system, main + 100% reserve cylinder bank, with ISO 14520 door fan test and sealing of leaks",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q19",
+     "text": "Overhead cable tray for copper",
+     "amount": "210 m"
+    },
+    {
+     "id": "Q20",
+     "text": "Option, not in scope of tender: remote monitoring subscription, 12 months",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q21",
+     "text": "Two-component resin sealer on concrete under access floor, prevents dusting",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q22",
+     "text": "LED lighting 500 lux incl. emergency lighting, 3 h battery",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q23",
+     "text": "IP bullet camera, 4 MP, outdoor, installed",
+     "amount": "12 pcs"
+    },
+    {
+     "id": "Q24",
+     "text": "HAC enclosure per corridor: roof panels, two auto-closing door sets (front and rear)",
+     "amount": "8 sets"
+    },
+    {
+     "id": "Q25",
+     "text": "Perforated floor tile with adjustable damper",
+     "amount": "140 pcs"
+    },
+    {
+     "id": "Q26",
+     "text": "VMS server with disk array sized for a 90-day retention, 24/7 recording of every channel",
+     "amount": "1 lot"
+    },
+    {
+     "id": "N1",
+     "text": "Offer validity: 90 days from submission.",
+     "amount": ""
+    },
+    {
+     "id": "N2",
+     "text": "Prices are in EUR and exclude VAT.",
+     "amount": ""
+    },
+    {
+     "id": "N3",
+     "text": "Meals and accommodation for the client's staff are not included.",
+     "amount": ""
+    },
+    {
+     "id": "N4",
+     "text": "Import duties outside Türkiye are not included.",
+     "amount": ""
+    },
+    {
+     "id": "N5",
+     "text": "Payment: 30% advance, balance against progress.",
+     "amount": ""
+    },
+    {
+     "id": "N6",
+     "text": "Performance bond: 10% of the contract value, valid until provisional acceptance.",
+     "amount": ""
+    }
+   ],
+   "stated_total": "922443.89",
+   "findings": [],
+   "unresolved": [],
+   "arithmetic": {
+    "errors": [],
+    "corrected_total": "922443.89"
+   },
+   "rejections": 0,
+   "seconds": 19.60575070901541,
+   "cost_usd": 0.0033041750000000003
+  },
+  {
+   "name": "interior-05",
+   "supplier": "Karaca Endustri",
+   "tender": "interior",
+   "planted": {
+    "5.2": "outdated",
+    "7.1": "outdated",
+    "3.1": "short",
+    "4.4": "excluded",
+    "6.2": "excluded",
+    "8.1": "short",
+    "4.2": "excluded"
+   },
+   "clauses": {
+    "1.1": "The works cover the passive network, access control, video surveillance and fire protection of Data Hall 2 and its two meet-me rooms.",
+    "1.2": "The offer shall remain valid for 90 days from the submission date.",
+    "1.3": "Racks, active network equipment and servers will be supplied and installed by the Employer.",
+    "2.1": "Supply and install 288 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "2.2": "Supply and install 1,920 Cat 6A shielded copper links, including patch panels and labelling.",
+    "2.3": "Test every fibre with an OTDR in both directions and hand over the test reports in digital form.",
+    "2.4": "Install overhead cable trays separating copper and fibre, with a total length of 420 m.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+    "3.2": "Provide one (1) anti-tailgating mantrap at the entrance of the data hall.",
+    "3.3": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+    "3.4": "Provide video storage for 90 days of continuous recording from all cameras.",
+    "4.1": "Install a very early smoke detection system (aspirating type) covering the hall, the floor void and the ceiling void.",
+    "4.2": "Install an inert gas extinguishing system for the data hall, including a reserve cylinder bank of the same size as the main bank.",
+    "4.3": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+    "4.4": "Connect all fire and security alarms to the Employer's monitoring platform over an open, documented protocol.",
+    "4.5": "Portable fire extinguishers will be supplied by the Employer.",
+    "5.1": "The fit-out covers the white space of Data Hall 2 and the staging room next to it.",
+    "5.2": "The Contractor shall provide a performance bond of 10% of the contract value, valid until provisional acceptance.",
+    "6.1": "Supply and install 620 m2 of raised floor, 800 mm high, with a uniform load capacity of 20 kN/m2.",
+    "6.2": "Provide one (1) equipment ramp with handrails at the entrance of the staging room.",
+    "6.3": "Supply 140 perforated floor tiles with adjustable dampers.",
+    "7.1": "Supply and install hot aisle containment for eight (8) aisles, with self-closing doors at both ends of each aisle.",
+    "7.2": "Supply 1,500 blanking panels, 1U, tool-free mounting.",
+    "8.1": "Supply and install four (4) double-leaf steel doors with fire rating EI 90.",
+    "8.2": "Install LED lighting at 500 lux, with emergency lighting that runs for three (3) hours on battery.",
+    "8.3": "Seal the concrete slab under the raised floor with a dust-binding epoxy coating.",
+    "8.4": "Clean the finished hall to ISO 14644-1 class 8 and hand over a particle measurement report.",
+    "8.5": "Signage and floor markings will be done by the Employer."
+   },
+   "before": {
+    "1.2": "The offer shall remain valid for 60 days from the submission date.",
+    "2.1": "Supply and install 144 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers.",
+    "3.3": "Supply and install 38 IP cameras with a resolution of at least 4 MP.",
+    "4.5": "Supply 24 portable CO2 fire extinguishers with wall brackets.",
+    "5.2": "The Contractor shall provide a performance bond of 5% of the contract value, valid until provisional acceptance.",
+    "6.1": "Supply and install 560 m2 of raised floor, 800 mm high, with a uniform load capacity of 20 kN/m2.",
+    "7.1": "Supply and install hot aisle containment for six (6) aisles, with self-closing doors at both ends of each aisle.",
+    "8.5": "Supply and install signage and floor markings."
+   },
+   "lines": [
+    {
+     "id": "Q1",
+     "text": "Final cleaning to ISO 14644-1 class 8 incl. particle report",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q2",
+     "text": "Mantrap with anti-tailgating detection, data hall entrance",
+     "amount": "1 pc"
+    },
+    {
+     "id": "Q3",
+     "text": "Blanking panel 1U, tool-free",
+     "amount": "1500 pcs"
+    },
+    {
+     "id": "Q4",
+     "text": "Cat 6A S/FTP permanent link incl. patch panel port and label, rows F to H",
+     "amount": "720 links"
+    },
+    {
+     "id": "Q5",
+     "text": "Double-leaf steel door EI 60, installed",
+     "amount": "4 pcs"
+    },
+    {
+     "id": "Q6",
+     "text": "VESDA-type air sampling network for room, raised floor and ceiling plenum",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q7",
+     "text": "Inert gas extinguishing system, main + 100% reserve cylinder bank",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q8",
+     "text": "Two-component resin sealer on concrete under access floor, prevents dusting",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q9",
+     "text": "Hot aisle containment, self-closing doors at both ends",
+     "amount": "6 aisles"
+    },
+    {
+     "id": "Q10",
+     "text": "Raised floor, 800 mm, 20 kN/m2, installed",
+     "amount": "620 m2"
+    },
+    {
+     "id": "Q11",
+     "text": "Cat 6A S/FTP permanent link incl. patch panel port and label, rows A to E",
+     "amount": "1200 links"
+    },
+    {
+     "id": "Q12",
+     "text": "Perforated floor tile with adjustable damper",
+     "amount": "140 pcs"
+    },
+    {
+     "id": "Q13",
+     "text": "OS2 single-mode trunk, 288 fibres, per route, installed",
+     "amount": "2 routes"
+    },
+    {
+     "id": "Q14",
+     "text": "Network video recorder and storage, 90 days continuous, all cameras",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q15",
+     "text": "Bidirectional OTDR testing of all fibres, digital reports",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q16",
+     "text": "Option, not in scope of tender: remote monitoring subscription, 12 months",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q17",
+     "text": "IP dome camera, 4 MP, installed",
+     "amount": "46 pcs"
+    },
+    {
+     "id": "Q18",
+     "text": "Access-controlled door set with card reader, prepared for a biometric module",
+     "amount": "18 doors"
+    },
+    {
+     "id": "Q19",
+     "text": "Door fan room integrity test ISO 14520 incl. sealing",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q20",
+     "text": "LED lighting 500 lux incl. emergency lighting, 3 h battery",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q21",
+     "text": "Overhead cable tray, separate copper and fibre compartments",
+     "amount": "420 m"
+    },
+    {
+     "id": "Q22",
+     "text": "Project management and documentation",
+     "amount": "1 lot"
+    },
+    {
+     "id": "N1",
+     "text": "Meals and accommodation for the client's staff are not included.",
+     "amount": ""
+    },
+    {
+     "id": "N2",
+     "text": "Ramps and handrails are excluded.",
+     "amount": ""
+    },
+    {
+     "id": "N3",
+     "text": "Prices are in EUR and exclude VAT.",
+     "amount": ""
+    },
+    {
+     "id": "N4",
+     "text": "Performance bond: 5% of the contract value, valid until provisional acceptance.",
+     "amount": ""
+    },
+    {
+     "id": "N5",
+     "text": "Payment: 30% advance, balance against progress.",
+     "amount": ""
+    },
+    {
+     "id": "N6",
+     "text": "Interfaces to third-party monitoring software are not included.",
+     "amount": ""
+    },
+    {
+     "id": "N7",
+     "text": "Offer validity: 90 days from submission.",
+     "amount": ""
+    },
+    {
+     "id": "N8",
+     "text": "Import duties outside Türkiye are not included.",
+     "amount": ""
+    },
+    {
+     "id": "N9",
+     "text": "The reserve cylinder bank is quoted as an option and is not part of the total.",
+     "amount": ""
+    }
+   ],
+   "stated_total": "845492.3",
+   "findings": [
+    {
+     "clause": "3.1",
+     "status": "short",
+     "clause_evidence": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+     "quote_lines": [
+      "Q18"
+     ],
+     "explanation": "Q18 covers 18 doors with card readers but only prepares them for a biometric module. Fingerprint or face verification is not supplied."
+    },
+    {
+     "clause": "4.2",
+     "status": "excluded",
+     "clause_evidence": "Install an inert gas extinguishing system for the data hall, including a reserve cylinder bank of the same size as the main bank.",
+     "quote_lines": [
+      "Q7",
+      "N9"
+     ],
+     "explanation": "Q7 lists a 100% reserve bank, but note N9 says the reserve bank is an option and not part of the total, so it is not included in the offer."
+    },
+    {
+     "clause": "4.4",
+     "status": "excluded",
+     "clause_evidence": "Connect all fire and security alarms to the Employer's monitoring platform over an open, documented protocol.",
+     "quote_lines": [
+      "N6"
+     ],
+     "explanation": "Note N6 excludes interfaces to third-party monitoring software, so the connection to the Employer's platform is not included."
+    },
+    {
+     "clause": "5.2",
+     "status": "outdated",
+     "clause_evidence": "The Contractor shall provide a performance bond of 10% of the contract value, valid until provisional acceptance.",
+     "quote_lines": [
+      "N4"
+     ],
+     "explanation": "The quote offers a 5% bond, which matches the previous revision. The current revision requires 10%."
+    },
+    {
+     "clause": "6.2",
+     "status": "excluded",
+     "clause_evidence": "Provide one (1) equipment ramp with handrails at the entrance of the staging room.",
+     "quote_lines": [
+      "N2"
+     ],
+     "explanation": "Note N2 states that ramps and handrails are excluded."
+    },
+    {
+     "clause": "7.1",
+     "status": "outdated",
+     "clause_evidence": "Supply and install hot aisle containment for eight (8) aisles, with self-closing doors at both ends of each aisle.",
+     "quote_lines": [
+      "Q9"
+     ],
+     "explanation": "Q9 offers containment for six aisles, which is the previous revision's value. The current revision requires eight."
+    },
+    {
+     "clause": "8.1",
+     "status": "short",
+     "clause_evidence": "Supply and install four (4) double-leaf steel doors with fire rating EI 90.",
+     "quote_lines": [
+      "Q5"
+     ],
+     "explanation": "Q5 offers the four double-leaf doors at EI 60, which is a lower fire rating than the EI 90 required."
+    }
+   ],
+   "unresolved": [],
+   "arithmetic": {
+    "errors": [
+     {
+      "line": "TOTAL",
+      "stated": "845492.3",
+      "expected": "855492.30"
+     }
+    ],
+    "corrected_total": "855492.30"
+   },
+   "rejections": 0,
+   "seconds": 20.89020550000714,
+   "cost_usd": 0.00355544
+  },
+  {
+   "name": "interior-06",
+   "supplier": "Nordwind Systems",
+   "tender": "interior",
+   "planted": {
+    "8.4": "missing",
+    "4.3": "missing",
+    "1.2": "short",
+    "2.2": "short",
+    "3.4": "short",
+    "6.3": "short",
+    "8.2": "short"
+   },
+   "clauses": {
+    "1.1": "The works cover the passive network, access control, video surveillance and fire protection of Data Hall 2 and its two meet-me rooms.",
+    "1.2": "The offer shall remain valid for 90 days from the submission date.",
+    "1.3": "Racks, active network equipment and servers will be supplied and installed by the Employer.",
+    "2.1": "Supply and install 288 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "2.2": "Supply and install 1,920 Cat 6A shielded copper links, including patch panels and labelling.",
+    "2.3": "Test every fibre with an OTDR in both directions and hand over the test reports in digital form.",
+    "2.4": "Install overhead cable trays separating copper and fibre, with a total length of 420 m.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+    "3.2": "Provide one (1) anti-tailgating mantrap at the entrance of the data hall.",
+    "3.3": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+    "3.4": "Provide video storage for 90 days of continuous recording from all cameras.",
+    "4.1": "Install a very early smoke detection system (aspirating type) covering the hall, the floor void and the ceiling void.",
+    "4.2": "Install an inert gas extinguishing system for the data hall, including a reserve cylinder bank of the same size as the main bank.",
+    "4.3": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+    "4.4": "Connect all fire and security alarms to the Employer's monitoring platform over an open, documented protocol.",
+    "4.5": "Portable fire extinguishers will be supplied by the Employer.",
+    "5.1": "The fit-out covers the white space of Data Hall 2 and the staging room next to it.",
+    "5.2": "The Contractor shall provide a performance bond of 10% of the contract value, valid until provisional acceptance.",
+    "6.1": "Supply and install 620 m2 of raised floor, 800 mm high, with a uniform load capacity of 20 kN/m2.",
+    "6.2": "Provide one (1) equipment ramp with handrails at the entrance of the staging room.",
+    "6.3": "Supply 140 perforated floor tiles with adjustable dampers.",
+    "7.1": "Supply and install hot aisle containment for eight (8) aisles, with self-closing doors at both ends of each aisle.",
+    "7.2": "Supply 1,500 blanking panels, 1U, tool-free mounting.",
+    "8.1": "Supply and install four (4) double-leaf steel doors with fire rating EI 90.",
+    "8.2": "Install LED lighting at 500 lux, with emergency lighting that runs for three (3) hours on battery.",
+    "8.3": "Seal the concrete slab under the raised floor with a dust-binding epoxy coating.",
+    "8.4": "Clean the finished hall to ISO 14644-1 class 8 and hand over a particle measurement report.",
+    "8.5": "Signage and floor markings will be done by the Employer."
+   },
+   "before": {
+    "1.2": "The offer shall remain valid for 60 days from the submission date.",
+    "2.1": "Supply and install 144 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers.",
+    "3.3": "Supply and install 38 IP cameras with a resolution of at least 4 MP.",
+    "4.5": "Supply 24 portable CO2 fire extinguishers with wall brackets.",
+    "5.2": "The Contractor shall provide a performance bond of 5% of the contract value, valid until provisional acceptance.",
+    "6.1": "Supply and install 560 m2 of raised floor, 800 mm high, with a uniform load capacity of 20 kN/m2.",
+    "7.1": "Supply and install hot aisle containment for six (6) aisles, with self-closing doors at both ends of each aisle.",
+    "8.5": "Supply and install signage and floor markings."
+   },
+   "lines": [
+    {
+     "id": "Q1",
+     "text": "Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q2",
+     "text": "Inert gas extinguishing system, main + 100% reserve cylinder bank",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q3",
+     "text": "IP dome camera, 4 MP, indoor, installed",
+     "amount": "34 pcs"
+    },
+    {
+     "id": "Q4",
+     "text": "Perforated floor tile with adjustable damper, white space",
+     "amount": "90 pcs"
+    },
+    {
+     "id": "Q5",
+     "text": "Option, not in scope of tender: remote monitoring subscription, 12 months",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q6",
+     "text": "Raised floor, 800 mm, 20 kN/m2, installed, including equipment ramp with handrails at the staging room",
+     "amount": "620 m2"
+    },
+    {
+     "id": "Q7",
+     "text": "Network video recorder and storage, 90 days, motion-triggered recording, all cameras",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q8",
+     "text": "Hot aisle containment, self-closing doors at both ends",
+     "amount": "8 aisles"
+    },
+    {
+     "id": "Q9",
+     "text": "Overhead cable tray, separate copper and fibre compartments",
+     "amount": "420 m"
+    },
+    {
+     "id": "Q10",
+     "text": "Cat 6A S/FTP permanent link incl. patch panel port and label, rows A to E",
+     "amount": "1200 links"
+    },
+    {
+     "id": "Q11",
+     "text": "Mantrap with anti-tailgating detection, data hall entrance",
+     "amount": "1 pc"
+    },
+    {
+     "id": "Q12",
+     "text": "Access-controlled door set with card + biometric reader",
+     "amount": "18 doors"
+    },
+    {
+     "id": "Q13",
+     "text": "Blanking panel 1U, tool-free",
+     "amount": "1500 pcs"
+    },
+    {
+     "id": "Q14",
+     "text": "OS2 single-mode trunk, 288 fibres, per route, installed, tested both ways by OTDR on every fibre, digital reports handed over",
+     "amount": "2 routes"
+    },
+    {
+     "id": "Q15",
+     "text": "Double-leaf steel door EI 90, installed",
+     "amount": "4 pcs"
+    },
+    {
+     "id": "Q16",
+     "text": "IP bullet camera, 4 MP, outdoor, installed",
+     "amount": "12 pcs"
+    },
+    {
+     "id": "Q17",
+     "text": "Aspirating smoke detection: hall, floor void and ceiling void",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q18",
+     "text": "Project management and documentation",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q19",
+     "text": "LED lighting 500 lux incl. emergency lighting, 1 h battery",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q20",
+     "text": "Perforated floor tile with adjustable damper, spare",
+     "amount": "30 pcs"
+    },
+    {
+     "id": "Q21",
+     "text": "Dust-binding epoxy coating of slab below raised floor",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q22",
+     "text": "Cat 6A S/FTP permanent link incl. patch panel port and label, rows F to H",
+     "amount": "620 links"
+    },
+    {
+     "id": "N1",
+     "text": "Payment: 30% advance, balance against progress.",
+     "amount": ""
+    },
+    {
+     "id": "N2",
+     "text": "Import duties outside Türkiye are not included.",
+     "amount": ""
+    },
+    {
+     "id": "N3",
+     "text": "Meals and accommodation for the client's staff are not included.",
+     "amount": ""
+    },
+    {
+     "id": "N4",
+     "text": "Performance bond: 10% of the contract value, valid until provisional acceptance.",
+     "amount": ""
+    },
+    {
+     "id": "N5",
+     "text": "Offer validity: 90 days from submission, except for copper cabling prices, which hold for 30 days.",
+     "amount": ""
+    },
+    {
+     "id": "N6",
+     "text": "Prices are in EUR and exclude VAT.",
+     "amount": ""
+    }
+   ],
+   "stated_total": "874820.83",
+   "findings": [
+    {
+     "clause": "1.2",
+     "status": "short",
+     "clause_evidence": "The offer shall remain valid for 90 days from the submission date.",
+     "quote_lines": [
+      "N5"
+     ],
+     "explanation": "N5 gives 90 days overall, but copper cabling prices hold for only 30 days, so part of the offer falls short of the 90-day validity."
+    },
+    {
+     "clause": "2.2",
+     "status": "short",
+     "clause_evidence": "Supply and install 1,920 Cat 6A shielded copper links, including patch panels and labelling.",
+     "quote_lines": [
+      "Q10",
+      "Q22"
+     ],
+     "explanation": "Q10 (1,200 links) and Q22 (620 links) total 1,820 links, which is 100 short of the 1,920 required."
+    },
+    {
+     "clause": "3.4",
+     "status": "short",
+     "clause_evidence": "Provide video storage for 90 days of continuous recording from all cameras.",
+     "quote_lines": [
+      "Q7"
+     ],
+     "explanation": "Q7 offers 90 days of storage but with motion-triggered recording, not continuous recording."
+    },
+    {
+     "clause": "4.3",
+     "status": "missing",
+     "clause_evidence": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+     "quote_lines": [],
+     "explanation": "No quoted line includes the door fan test or leak sealing, and no note excludes it."
+    },
+    {
+     "clause": "6.3",
+     "status": "short",
+     "clause_evidence": "Supply 140 perforated floor tiles with adjustable dampers.",
+     "quote_lines": [
+      "Q4",
+      "Q20"
+     ],
+     "explanation": "Q4 (90 pcs) and Q20 (30 spare) total 120 tiles, which is 20 fewer than the 140 required."
+    },
+    {
+     "clause": "8.2",
+     "status": "short",
+     "clause_evidence": "Install LED lighting at 500 lux, with emergency lighting that runs for three (3) hours on battery.",
+     "quote_lines": [
+      "Q19"
+     ],
+     "explanation": "Q19 gives 500 lux LED with emergency lighting on a 1 h battery, not the 3 h required."
+    },
+    {
+     "clause": "8.4",
+     "status": "missing",
+     "clause_evidence": "Clean the finished hall to ISO 14644-1 class 8 and hand over a particle measurement report.",
+     "quote_lines": [],
+     "explanation": "No quoted line covers the ISO 14644-1 class 8 cleaning or the particle measurement report, and no note excludes it."
+    }
+   ],
+   "unresolved": [],
+   "arithmetic": {
+    "errors": [],
+    "corrected_total": "874820.83"
+   },
+   "rejections": 0,
+   "seconds": 22.017983290948905,
+   "cost_usd": 0.003628595
+  },
+  {
+   "name": "security-01",
+   "supplier": "Altin Kule Teknik",
+   "tender": "security",
+   "planted": {},
+   "clauses": {
+    "1.1": "The works cover the passive network, access control, video surveillance and fire protection of Data Hall 2 and its two meet-me rooms.",
+    "1.2": "The offer shall remain valid for 90 days from the submission date.",
+    "1.3": "Racks, active network equipment and servers will be supplied and installed by the Employer.",
+    "2.1": "Supply and install 288 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "2.2": "Supply and install 1,920 Cat 6A shielded copper links, including patch panels and labelling.",
+    "2.3": "Test every fibre with an OTDR in both directions and hand over the test reports in digital form.",
+    "2.4": "Install overhead cable trays separating copper and fibre, with a total length of 420 m.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+    "3.2": "Provide one (1) anti-tailgating mantrap at the entrance of the data hall.",
+    "3.3": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+    "3.4": "Provide video storage for 90 days of continuous recording from all cameras.",
+    "4.1": "Install a very early smoke detection system (aspirating type) covering the hall, the floor void and the ceiling void.",
+    "4.2": "Install an inert gas extinguishing system for the data hall, including a reserve cylinder bank of the same size as the main bank.",
+    "4.3": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+    "4.4": "Connect all fire and security alarms to the Employer's monitoring platform over an open, documented protocol.",
+    "4.5": "Portable fire extinguishers will be supplied by the Employer."
+   },
+   "before": {
+    "1.2": "The offer shall remain valid for 60 days from the submission date.",
+    "2.1": "Supply and install 144 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers.",
+    "3.3": "Supply and install 38 IP cameras with a resolution of at least 4 MP.",
+    "4.5": "Supply 24 portable CO2 fire extinguishers with wall brackets."
+   },
+   "lines": [
+    {
+     "id": "Q1",
+     "text": "OS2 single-mode trunk, 288 fibres, per route, installed, tested both ways by OTDR on every fibre, digital reports handed over",
+     "amount": "2 routes"
+    },
+    {
+     "id": "Q2",
+     "text": "VESDA-type air sampling network for room, raised floor and ceiling plenum",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q3",
+     "text": "IP dome camera, 4 MP, installed",
+     "amount": "46 pcs"
+    },
+    {
+     "id": "Q4",
+     "text": "Door fan room integrity test ISO 14520 incl. sealing",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q5",
+     "text": "Interlocking security portal, single-person passage, DH2 entry",
+     "amount": "1 pc"
+    },
+    {
+     "id": "Q6",
+     "text": "Inert gas extinguishing system, main + 100% reserve cylinder bank",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q7",
+     "text": "Network video recorder and storage, 90 days continuous, all cameras",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q8",
+     "text": "Overhead cable tray, separate copper and fibre compartments",
+     "amount": "420 m"
+    },
+    {
+     "id": "Q9",
+     "text": "Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q10",
+     "text": "Cat 6A S/FTP permanent link incl. patch panel port and label",
+     "amount": "1920 links"
+    },
+    {
+     "id": "Q11",
+     "text": "Access-controlled door set with card + biometric reader",
+     "amount": "18 doors"
+    },
+    {
+     "id": "N1",
+     "text": "Payment: 30% advance, balance against progress.",
+     "amount": ""
+    },
+    {
+     "id": "N2",
+     "text": "Prices are in EUR and exclude VAT.",
+     "amount": ""
+    },
+    {
+     "id": "N3",
+     "text": "Offer validity: 90 days from submission.",
+     "amount": ""
+    }
+   ],
+   "stated_total": "597697.32",
+   "findings": [],
+   "unresolved": [],
+   "arithmetic": {
+    "errors": [],
+    "corrected_total": "597697.32"
+   },
+   "rejections": 0,
+   "seconds": 13.083460249996278,
+   "cost_usd": 0.002177915
+  },
+  {
+   "name": "security-02",
+   "supplier": "Marmara Proses",
+   "tender": "security",
+   "planted": {
+    "2.1": "outdated",
+    "3.1": "outdated",
+    "3.3": "outdated",
+    "1.2": "outdated"
+   },
+   "clauses": {
+    "1.1": "The works cover the passive network, access control, video surveillance and fire protection of Data Hall 2 and its two meet-me rooms.",
+    "1.2": "The offer shall remain valid for 90 days from the submission date.",
+    "1.3": "Racks, active network equipment and servers will be supplied and installed by the Employer.",
+    "2.1": "Supply and install 288 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "2.2": "Supply and install 1,920 Cat 6A shielded copper links, including patch panels and labelling.",
+    "2.3": "Test every fibre with an OTDR in both directions and hand over the test reports in digital form.",
+    "2.4": "Install overhead cable trays separating copper and fibre, with a total length of 420 m.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+    "3.2": "Provide one (1) anti-tailgating mantrap at the entrance of the data hall.",
+    "3.3": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+    "3.4": "Provide video storage for 90 days of continuous recording from all cameras.",
+    "4.1": "Install a very early smoke detection system (aspirating type) covering the hall, the floor void and the ceiling void.",
+    "4.2": "Install an inert gas extinguishing system for the data hall, including a reserve cylinder bank of the same size as the main bank.",
+    "4.3": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+    "4.4": "Connect all fire and security alarms to the Employer's monitoring platform over an open, documented protocol.",
+    "4.5": "Portable fire extinguishers will be supplied by the Employer."
+   },
+   "before": {
+    "1.2": "The offer shall remain valid for 60 days from the submission date.",
+    "2.1": "Supply and install 144 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers.",
+    "3.3": "Supply and install 38 IP cameras with a resolution of at least 4 MP.",
+    "4.5": "Supply 24 portable CO2 fire extinguishers with wall brackets."
+   },
+   "lines": [
+    {
+     "id": "Q1",
+     "text": "Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q2",
+     "text": "Overhead cable tray, separate copper and fibre compartments",
+     "amount": "420 m"
+    },
+    {
+     "id": "Q3",
+     "text": "Access-controlled door set with card reader",
+     "amount": "18 doors"
+    },
+    {
+     "id": "Q4",
+     "text": "Network video recorder and storage, 90 days continuous, all cameras",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q5",
+     "text": "IP dome camera, 4 MP, installed",
+     "amount": "38 pcs"
+    },
+    {
+     "id": "Q6",
+     "text": "Mantrap with anti-tailgating detection, data hall entrance",
+     "amount": "1 pc"
+    },
+    {
+     "id": "Q7",
+     "text": "Cat 6A S/FTP permanent link incl. patch panel port and label",
+     "amount": "1920 links"
+    },
+    {
+     "id": "Q8",
+     "text": "Aspirating smoke detection: hall, floor void and ceiling void",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q9",
+     "text": "Bidirectional OTDR testing of all fibres, digital reports",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q10",
+     "text": "Inert gas extinguishing system, main + 100% reserve cylinder bank, with ISO 14520 door fan test and sealing of leaks",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q11",
+     "text": "OS2 single-mode trunk, 144 fibres, per route, installed",
+     "amount": "2 routes"
+    },
+    {
+     "id": "N1",
+     "text": "Payment: 30% advance, balance against progress.",
+     "amount": ""
+    },
+    {
+     "id": "N2",
+     "text": "Prices are in EUR and exclude VAT.",
+     "amount": ""
+    },
+    {
+     "id": "N3",
+     "text": "Offer validity: 60 days from submission.",
+     "amount": ""
+    }
+   ],
+   "stated_total": "551211.58",
+   "findings": [
+    {
+     "clause": "1.2",
+     "status": "outdated",
+     "clause_evidence": "The offer shall remain valid for 90 days from the submission date.",
+     "quote_lines": [
+      "N3"
+     ],
+     "explanation": "The quote states 60 days validity, which is the previous revision's requirement; the current revision asks for 90 days."
+    },
+    {
+     "clause": "2.1",
+     "status": "outdated",
+     "clause_evidence": "Supply and install 288 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+     "quote_lines": [
+      "Q11"
+     ],
+     "explanation": "The quote offers 144 fibres per route, the previous revision's count; the current revision requires 288 fibres per route."
+    },
+    {
+     "clause": "3.1",
+     "status": "short",
+     "clause_evidence": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+     "quote_lines": [
+      "Q3"
+     ],
+     "explanation": "Q3 covers 18 card-reader doors but no fingerprint or face verification, which the current revision requires."
+    },
+    {
+     "clause": "3.3",
+     "status": "outdated",
+     "clause_evidence": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+     "quote_lines": [
+      "Q5"
+     ],
+     "explanation": "The quote offers 38 cameras, the previous revision's count; the current revision requires 46."
+    }
+   ],
+   "unresolved": [],
+   "arithmetic": {
+    "errors": [],
+    "corrected_total": "551211.58"
+   },
+   "rejections": 0,
+   "seconds": 12.770842500030994,
+   "cost_usd": 0.00206693
+  },
+  {
+   "name": "security-03",
+   "supplier": "Delta Saha",
+   "tender": "security",
+   "planted": {
+    "3.2": "missing",
+    "4.3": "missing"
+   },
+   "clauses": {
+    "1.1": "The works cover the passive network, access control, video surveillance and fire protection of Data Hall 2 and its two meet-me rooms.",
+    "1.2": "The offer shall remain valid for 90 days from the submission date.",
+    "1.3": "Racks, active network equipment and servers will be supplied and installed by the Employer.",
+    "2.1": "Supply and install 288 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "2.2": "Supply and install 1,920 Cat 6A shielded copper links, including patch panels and labelling.",
+    "2.3": "Test every fibre with an OTDR in both directions and hand over the test reports in digital form.",
+    "2.4": "Install overhead cable trays separating copper and fibre, with a total length of 420 m.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+    "3.2": "Provide one (1) anti-tailgating mantrap at the entrance of the data hall.",
+    "3.3": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+    "3.4": "Provide video storage for 90 days of continuous recording from all cameras.",
+    "4.1": "Install a very early smoke detection system (aspirating type) covering the hall, the floor void and the ceiling void.",
+    "4.2": "Install an inert gas extinguishing system for the data hall, including a reserve cylinder bank of the same size as the main bank.",
+    "4.3": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+    "4.4": "Connect all fire and security alarms to the Employer's monitoring platform over an open, documented protocol.",
+    "4.5": "Portable fire extinguishers will be supplied by the Employer."
+   },
+   "before": {
+    "1.2": "The offer shall remain valid for 60 days from the submission date.",
+    "2.1": "Supply and install 144 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers.",
+    "3.3": "Supply and install 38 IP cameras with a resolution of at least 4 MP.",
+    "4.5": "Supply 24 portable CO2 fire extinguishers with wall brackets."
+   },
+   "lines": [
+    {
+     "id": "Q1",
+     "text": "Bidirectional OTDR testing of all fibres, digital reports",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q2",
+     "text": "IP dome camera, 4 MP, installed",
+     "amount": "46 pcs"
+    },
+    {
+     "id": "Q3",
+     "text": "Overhead cable tray, separate copper and fibre compartments",
+     "amount": "420 m"
+    },
+    {
+     "id": "Q4",
+     "text": "Inert gas extinguishing system, main + 100% reserve cylinder bank",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q5",
+     "text": "Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q6",
+     "text": "VMS server with disk array sized for a 90-day retention, 24/7 recording of every channel",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q7",
+     "text": "Access-controlled door set with card + biometric reader",
+     "amount": "18 doors"
+    },
+    {
+     "id": "Q8",
+     "text": "Cat 6A S/FTP permanent link incl. patch panel port and label",
+     "amount": "1920 links"
+    },
+    {
+     "id": "Q9",
+     "text": "Aspirating smoke detection: hall, floor void and ceiling void",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q10",
+     "text": "OS2 single-mode trunk, 288 fibres, per route, installed",
+     "amount": "2 routes"
+    },
+    {
+     "id": "N1",
+     "text": "Prices are in EUR and exclude VAT.",
+     "amount": ""
+    },
+    {
+     "id": "N2",
+     "text": "Payment: 30% advance, balance against progress.",
+     "amount": ""
+    },
+    {
+     "id": "N3",
+     "text": "Offer validity: 90 days from submission.",
+     "amount": ""
+    }
+   ],
+   "stated_total": "545713.47",
+   "findings": [
+    {
+     "clause": "3.2",
+     "status": "missing",
+     "clause_evidence": "Provide one (1) anti-tailgating mantrap at the entrance of the data hall.",
+     "quote_lines": [],
+     "explanation": "No quote line offers a mantrap, and no note excludes it."
+    },
+    {
+     "clause": "4.3",
+     "status": "missing",
+     "clause_evidence": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+     "quote_lines": [],
+     "explanation": "No quote line includes the door fan test or sealing of leaks, and no note excludes it."
+    }
+   ],
+   "unresolved": [],
+   "arithmetic": {
+    "errors": [],
+    "corrected_total": "545713.47"
+   },
+   "rejections": 0,
+   "seconds": 12.10206579201622,
+   "cost_usd": 0.001950875
+  },
+  {
+   "name": "security-04",
+   "supplier": "Karaca Endustri",
+   "tender": "security",
+   "planted": {
+    "3.2": "excluded",
+    "4.4": "excluded"
+   },
+   "clauses": {
+    "1.1": "The works cover the passive network, access control, video surveillance and fire protection of Data Hall 2 and its two meet-me rooms.",
+    "1.2": "The offer shall remain valid for 90 days from the submission date.",
+    "1.3": "Racks, active network equipment and servers will be supplied and installed by the Employer.",
+    "2.1": "Supply and install 288 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "2.2": "Supply and install 1,920 Cat 6A shielded copper links, including patch panels and labelling.",
+    "2.3": "Test every fibre with an OTDR in both directions and hand over the test reports in digital form.",
+    "2.4": "Install overhead cable trays separating copper and fibre, with a total length of 420 m.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+    "3.2": "Provide one (1) anti-tailgating mantrap at the entrance of the data hall.",
+    "3.3": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+    "3.4": "Provide video storage for 90 days of continuous recording from all cameras.",
+    "4.1": "Install a very early smoke detection system (aspirating type) covering the hall, the floor void and the ceiling void.",
+    "4.2": "Install an inert gas extinguishing system for the data hall, including a reserve cylinder bank of the same size as the main bank.",
+    "4.3": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+    "4.4": "Connect all fire and security alarms to the Employer's monitoring platform over an open, documented protocol.",
+    "4.5": "Portable fire extinguishers will be supplied by the Employer."
+   },
+   "before": {
+    "1.2": "The offer shall remain valid for 60 days from the submission date.",
+    "2.1": "Supply and install 144 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers.",
+    "3.3": "Supply and install 38 IP cameras with a resolution of at least 4 MP.",
+    "4.5": "Supply 24 portable CO2 fire extinguishers with wall brackets."
+   },
+   "lines": [
+    {
+     "id": "Q1",
+     "text": "IP dome camera, 4 MP, installed",
+     "amount": "46 pcs"
+    },
+    {
+     "id": "Q2",
+     "text": "Overhead cable tray, separate copper and fibre compartments",
+     "amount": "420 m"
+    },
+    {
+     "id": "Q3",
+     "text": "Access-controlled door set with card + biometric reader",
+     "amount": "18 doors"
+    },
+    {
+     "id": "Q4",
+     "text": "Shielded class EA copper channel, terminated at panels, labelled",
+     "amount": "1920 links"
+    },
+    {
+     "id": "Q5",
+     "text": "Inert gas extinguishing system, main + 100% reserve cylinder bank",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q6",
+     "text": "Bidirectional OTDR testing of all fibres, digital reports",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q7",
+     "text": "OS2 single-mode trunk, 288 fibres, per route, installed",
+     "amount": "2 routes"
+    },
+    {
+     "id": "Q8",
+     "text": "Network video recorder and storage, 90 days continuous, all cameras",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q9",
+     "text": "Door fan room integrity test ISO 14520 incl. sealing",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q10",
+     "text": "Aspirating smoke detection: hall, floor void and ceiling void",
+     "amount": "1 lot"
+    },
+    {
+     "id": "N1",
+     "text": "Payment: 30% advance, balance against progress.",
+     "amount": ""
+    },
+    {
+     "id": "N2",
+     "text": "Offer validity: 90 days from submission.",
+     "amount": ""
+    },
+    {
+     "id": "N3",
+     "text": "Security portals and interlocking doors are excluded.",
+     "amount": ""
+    },
+    {
+     "id": "N4",
+     "text": "Prices are in EUR and exclude VAT.",
+     "amount": ""
+    },
+    {
+     "id": "N5",
+     "text": "Interfaces to third-party monitoring software are not included.",
+     "amount": ""
+    }
+   ],
+   "stated_total": "541625.17",
+   "findings": [
+    {
+     "clause": "3.2",
+     "status": "excluded",
+     "clause_evidence": "Provide one (1) anti-tailgating mantrap at the entrance of the data hall.",
+     "quote_lines": [
+      "N3"
+     ],
+     "explanation": "A mantrap is a security portal with interlocking doors, and N3 excludes security portals and interlocking doors, so the mantrap is not in the quote."
+    },
+    {
+     "clause": "4.4",
+     "status": "excluded",
+     "clause_evidence": "Connect all fire and security alarms to the Employer's monitoring platform over an open, documented protocol.",
+     "quote_lines": [
+      "N5"
+     ],
+     "explanation": "N5 excludes interfaces to third-party monitoring software, so the connection to the Employer's monitoring platform is not included."
+    }
+   ],
+   "unresolved": [],
+   "arithmetic": {
+    "errors": [
+     {
+      "line": "TOTAL",
+      "stated": "541625.17",
+      "expected": "551625.17"
+     }
+    ],
+    "corrected_total": "551625.17"
+   },
+   "rejections": 1,
+   "seconds": 13.920245708024595,
+   "cost_usd": 0.00225026
+  },
+  {
+   "name": "security-05",
+   "supplier": "Nordwind Systems",
+   "tender": "security",
+   "planted": {
+    "2.2": "short",
+    "2.3": "short",
+    "4.2": "short"
+   },
+   "clauses": {
+    "1.1": "The works cover the passive network, access control, video surveillance and fire protection of Data Hall 2 and its two meet-me rooms.",
+    "1.2": "The offer shall remain valid for 90 days from the submission date.",
+    "1.3": "Racks, active network equipment and servers will be supplied and installed by the Employer.",
+    "2.1": "Supply and install 288 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "2.2": "Supply and install 1,920 Cat 6A shielded copper links, including patch panels and labelling.",
+    "2.3": "Test every fibre with an OTDR in both directions and hand over the test reports in digital form.",
+    "2.4": "Install overhead cable trays separating copper and fibre, with a total length of 420 m.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+    "3.2": "Provide one (1) anti-tailgating mantrap at the entrance of the data hall.",
+    "3.3": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+    "3.4": "Provide video storage for 90 days of continuous recording from all cameras.",
+    "4.1": "Install a very early smoke detection system (aspirating type) covering the hall, the floor void and the ceiling void.",
+    "4.2": "Install an inert gas extinguishing system for the data hall, including a reserve cylinder bank of the same size as the main bank.",
+    "4.3": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+    "4.4": "Connect all fire and security alarms to the Employer's monitoring platform over an open, documented protocol.",
+    "4.5": "Portable fire extinguishers will be supplied by the Employer."
+   },
+   "before": {
+    "1.2": "The offer shall remain valid for 60 days from the submission date.",
+    "2.1": "Supply and install 144 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers.",
+    "3.3": "Supply and install 38 IP cameras with a resolution of at least 4 MP.",
+    "4.5": "Supply 24 portable CO2 fire extinguishers with wall brackets."
+   },
+   "lines": [
+    {
+     "id": "Q1",
+     "text": "VESDA-type air sampling network for room, raised floor and ceiling plenum",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q2",
+     "text": "OS2 single-mode trunk, 288 fibres, per route, installed",
+     "amount": "2 routes"
+    },
+    {
+     "id": "Q3",
+     "text": "Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q4",
+     "text": "Door fan room integrity test ISO 14520 incl. sealing",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q5",
+     "text": "Network video recorder and storage, 90 days continuous, all cameras",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q6",
+     "text": "Overhead cable tray, separate copper and fibre compartments",
+     "amount": "420 m"
+    },
+    {
+     "id": "Q7",
+     "text": "Access-controlled door set with card + biometric reader",
+     "amount": "18 doors"
+    },
+    {
+     "id": "Q8",
+     "text": "Cat 6 U/UTP permanent link incl. patch panel port and label",
+     "amount": "1920 links"
+    },
+    {
+     "id": "Q9",
+     "text": "Inert gas extinguishing system, main cylinder bank",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q10",
+     "text": "Mantrap with anti-tailgating detection, data hall entrance",
+     "amount": "1 pc"
+    },
+    {
+     "id": "Q11",
+     "text": "OTDR testing on a 10% sample of fibres, digital reports",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q12",
+     "text": "IP dome camera, 4 MP, installed",
+     "amount": "46 pcs"
+    },
+    {
+     "id": "N1",
+     "text": "Offer validity: 90 days from submission.",
+     "amount": ""
+    },
+    {
+     "id": "N2",
+     "text": "Prices are in EUR and exclude VAT.",
+     "amount": ""
+    },
+    {
+     "id": "N3",
+     "text": "Payment: 30% advance, balance against progress.",
+     "amount": ""
+    }
+   ],
+   "stated_total": "488606.9",
+   "findings": [
+    {
+     "clause": "2.2",
+     "status": "short",
+     "clause_evidence": "Supply and install 1,920 Cat 6A shielded copper links, including patch panels and labelling.",
+     "quote_lines": [
+      "Q8"
+     ],
+     "explanation": "Q8 offers Cat 6 U/UTP links, which is a lower category and unshielded compared with the required Cat 6A shielded links. Quantity and patch panels/labels are matched."
+    },
+    {
+     "clause": "2.3",
+     "status": "short",
+     "clause_evidence": "Test every fibre with an OTDR in both directions and hand over the test reports in digital form.",
+     "quote_lines": [
+      "Q11"
+     ],
+     "explanation": "Q11 offers OTDR testing on only a 10% sample of fibres, not every fibre. Digital reports are included."
+    },
+    {
+     "clause": "4.2",
+     "status": "short",
+     "clause_evidence": "Install an inert gas extinguishing system for the data hall, including a reserve cylinder bank of the same size as the main bank.",
+     "quote_lines": [
+      "Q9"
+     ],
+     "explanation": "Q9 covers only the main cylinder bank. No reserve cylinder bank of the same size is offered."
+    }
+   ],
+   "unresolved": [],
+   "arithmetic": {
+    "errors": [],
+    "corrected_total": "488606.90"
+   },
+   "rejections": 0,
+   "seconds": 12.924780333938543,
+   "cost_usd": 0.0020826200000000003
+  },
+  {
+   "name": "security-06",
+   "supplier": "Altin Kule Teknik",
+   "tender": "security",
+   "planted": {
+    "3.1": "short",
+    "3.3": "short",
+    "4.1": "short",
+    "2.4": "short"
+   },
+   "clauses": {
+    "1.1": "The works cover the passive network, access control, video surveillance and fire protection of Data Hall 2 and its two meet-me rooms.",
+    "1.2": "The offer shall remain valid for 90 days from the submission date.",
+    "1.3": "Racks, active network equipment and servers will be supplied and installed by the Employer.",
+    "2.1": "Supply and install 288 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "2.2": "Supply and install 1,920 Cat 6A shielded copper links, including patch panels and labelling.",
+    "2.3": "Test every fibre with an OTDR in both directions and hand over the test reports in digital form.",
+    "2.4": "Install overhead cable trays separating copper and fibre, with a total length of 420 m.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+    "3.2": "Provide one (1) anti-tailgating mantrap at the entrance of the data hall.",
+    "3.3": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+    "3.4": "Provide video storage for 90 days of continuous recording from all cameras.",
+    "4.1": "Install a very early smoke detection system (aspirating type) covering the hall, the floor void and the ceiling void.",
+    "4.2": "Install an inert gas extinguishing system for the data hall, including a reserve cylinder bank of the same size as the main bank.",
+    "4.3": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+    "4.4": "Connect all fire and security alarms to the Employer's monitoring platform over an open, documented protocol.",
+    "4.5": "Portable fire extinguishers will be supplied by the Employer."
+   },
+   "before": {
+    "1.2": "The offer shall remain valid for 60 days from the submission date.",
+    "2.1": "Supply and install 144 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers.",
+    "3.3": "Supply and install 38 IP cameras with a resolution of at least 4 MP.",
+    "4.5": "Supply 24 portable CO2 fire extinguishers with wall brackets."
+   },
+   "lines": [
+    {
+     "id": "Q1",
+     "text": "Door fan room integrity test ISO 14520 incl. sealing",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q2",
+     "text": "Overhead cable tray, separate copper and fibre compartments",
+     "amount": "350 m"
+    },
+    {
+     "id": "Q3",
+     "text": "Network video recorder and storage, 90 days continuous, all cameras",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q4",
+     "text": "IP dome camera, 2 MP, installed",
+     "amount": "46 pcs"
+    },
+    {
+     "id": "Q5",
+     "text": "Aspirating smoke detection: hall only",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q6",
+     "text": "Cat 6A S/FTP permanent link incl. patch panel port and label",
+     "amount": "1920 links"
+    },
+    {
+     "id": "Q7",
+     "text": "Access-controlled door set with card + biometric reader",
+     "amount": "14 doors"
+    },
+    {
+     "id": "Q8",
+     "text": "Inert gas extinguishing system, main + 100% reserve cylinder bank",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q9",
+     "text": "Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q10",
+     "text": "Mantrap with anti-tailgating detection, data hall entrance",
+     "amount": "1 pc"
+    },
+    {
+     "id": "Q11",
+     "text": "OS2 single-mode trunk, 288 fibres, per route, installed, tested both ways by OTDR on every fibre, digital reports handed over",
+     "amount": "2 routes"
+    },
+    {
+     "id": "N1",
+     "text": "Prices are in EUR and exclude VAT.",
+     "amount": ""
+    },
+    {
+     "id": "N2",
+     "text": "Payment: 30% advance, balance against progress.",
+     "amount": ""
+    },
+    {
+     "id": "N3",
+     "text": "Offer validity: 90 days from submission.",
+     "amount": ""
+    }
+   ],
+   "stated_total": "559357.51",
+   "findings": [
+    {
+     "clause": "2.4",
+     "status": "short",
+     "clause_evidence": "Install overhead cable trays separating copper and fibre, with a total length of 420 m.",
+     "quote_lines": [
+      "Q2"
+     ],
+     "explanation": "The quote offers separated copper and fibre trays but only 350 m against the 420 m required."
+    },
+    {
+     "clause": "3.1",
+     "status": "short",
+     "clause_evidence": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+     "quote_lines": [
+      "Q7"
+     ],
+     "explanation": "Q7 covers 14 doors with card and biometric readers, which is fewer than the 18 doors required."
+    },
+    {
+     "clause": "3.3",
+     "status": "short",
+     "clause_evidence": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+     "quote_lines": [
+      "Q4"
+     ],
+     "explanation": "The quantity of 46 matches, but Q4 offers 2 MP cameras, below the 4 MP minimum."
+    },
+    {
+     "clause": "4.1",
+     "status": "short",
+     "clause_evidence": "Install a very early smoke detection system (aspirating type) covering the hall, the floor void and the ceiling void.",
+     "quote_lines": [
+      "Q5"
+     ],
+     "explanation": "Q5 offers aspirating smoke detection for the hall only, without the floor void and ceiling void required."
+    }
+   ],
+   "unresolved": [],
+   "arithmetic": {
+    "errors": [],
+    "corrected_total": "559357.51"
+   },
+   "rejections": 0,
+   "seconds": 12.665455250069499,
+   "cost_usd": 0.002064695
+  },
+  {
+   "name": "security-07",
+   "supplier": "Marmara Proses",
+   "tender": "security",
+   "planted": {
+    "3.4": "short",
+    "4.3": "short",
+    "2.1": "short",
+    "2.4": "missing"
+   },
+   "clauses": {
+    "1.1": "The works cover the passive network, access control, video surveillance and fire protection of Data Hall 2 and its two meet-me rooms.",
+    "1.2": "The offer shall remain valid for 90 days from the submission date.",
+    "1.3": "Racks, active network equipment and servers will be supplied and installed by the Employer.",
+    "2.1": "Supply and install 288 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "2.2": "Supply and install 1,920 Cat 6A shielded copper links, including patch panels and labelling.",
+    "2.3": "Test every fibre with an OTDR in both directions and hand over the test reports in digital form.",
+    "2.4": "Install overhead cable trays separating copper and fibre, with a total length of 420 m.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+    "3.2": "Provide one (1) anti-tailgating mantrap at the entrance of the data hall.",
+    "3.3": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+    "3.4": "Provide video storage for 90 days of continuous recording from all cameras.",
+    "4.1": "Install a very early smoke detection system (aspirating type) covering the hall, the floor void and the ceiling void.",
+    "4.2": "Install an inert gas extinguishing system for the data hall, including a reserve cylinder bank of the same size as the main bank.",
+    "4.3": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+    "4.4": "Connect all fire and security alarms to the Employer's monitoring platform over an open, documented protocol.",
+    "4.5": "Portable fire extinguishers will be supplied by the Employer."
+   },
+   "before": {
+    "1.2": "The offer shall remain valid for 60 days from the submission date.",
+    "2.1": "Supply and install 144 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers.",
+    "3.3": "Supply and install 38 IP cameras with a resolution of at least 4 MP.",
+    "4.5": "Supply 24 portable CO2 fire extinguishers with wall brackets."
+   },
+   "lines": [
+    {
+     "id": "Q1",
+     "text": "Access-controlled door set with card + biometric reader",
+     "amount": "18 doors"
+    },
+    {
+     "id": "Q2",
+     "text": "Aspirating smoke detection: hall, floor void and ceiling void",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q3",
+     "text": "Interlocking security portal, single-person passage, DH2 entry",
+     "amount": "1 pc"
+    },
+    {
+     "id": "Q4",
+     "text": "Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q5",
+     "text": "Bidirectional OTDR testing of all fibres, digital reports",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q6",
+     "text": "Door fan room integrity test ISO 14520 incl. sealing of up to three leaks",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q7",
+     "text": "Network video recorder and storage, 30 days continuous, all cameras",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q8",
+     "text": "Inert gas extinguishing system, main + 100% reserve cylinder bank",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q9",
+     "text": "Cat 6A S/FTP permanent link incl. patch panel port and label",
+     "amount": "1920 links"
+    },
+    {
+     "id": "Q10",
+     "text": "IP dome camera, 4 MP, installed",
+     "amount": "46 pcs"
+    },
+    {
+     "id": "Q11",
+     "text": "OS2 single-mode trunk, 288 fibres, installed",
+     "amount": "1 route"
+    },
+    {
+     "id": "N1",
+     "text": "Prices are in EUR and exclude VAT.",
+     "amount": ""
+    },
+    {
+     "id": "N2",
+     "text": "Payment: 30% advance, balance against progress.",
+     "amount": ""
+    },
+    {
+     "id": "N3",
+     "text": "Offer validity: 90 days from submission.",
+     "amount": ""
+    }
+   ],
+   "stated_total": "503622.77",
+   "findings": [
+    {
+     "clause": "2.1",
+     "status": "short",
+     "clause_evidence": "Supply and install 288 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+     "quote_lines": [
+      "Q11"
+     ],
+     "explanation": "The quote has 288 fibres but only one route, while the clause requires two physically separate routes."
+    },
+    {
+     "clause": "2.4",
+     "status": "missing",
+     "clause_evidence": "Install overhead cable trays separating copper and fibre, with a total length of 420 m.",
+     "quote_lines": [],
+     "explanation": "No quote line includes cable trays, and no note excludes them."
+    },
+    {
+     "clause": "3.4",
+     "status": "short",
+     "clause_evidence": "Provide video storage for 90 days of continuous recording from all cameras.",
+     "quote_lines": [
+      "Q7"
+     ],
+     "explanation": "The quote's NVR provides 30 days of continuous recording, not the 90 days required."
+    },
+    {
+     "clause": "4.3",
+     "status": "short",
+     "clause_evidence": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+     "quote_lines": [
+      "Q6"
+     ],
+     "explanation": "The quote covers the door fan test but limits sealing to up to three leaks, while the clause requires sealing any leaks found."
+    }
+   ],
+   "unresolved": [],
+   "arithmetic": {
+    "errors": [
+     {
+      "line": "Q9",
+      "stated": "129461.76",
+      "expected": "143846.40"
+     }
+    ],
+    "corrected_total": "518007.41"
+   },
+   "rejections": 0,
+   "seconds": 12.809278542059474,
+   "cost_usd": 0.0020149950000000003
+  },
+  {
+   "name": "security-08",
+   "supplier": "Delta Saha",
+   "tender": "security",
+   "planted": {},
+   "clauses": {
+    "1.1": "The works cover the passive network, access control, video surveillance and fire protection of Data Hall 2 and its two meet-me rooms.",
+    "1.2": "The offer shall remain valid for 90 days from the submission date.",
+    "1.3": "Racks, active network equipment and servers will be supplied and installed by the Employer.",
+    "2.1": "Supply and install 288 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "2.2": "Supply and install 1,920 Cat 6A shielded copper links, including patch panels and labelling.",
+    "2.3": "Test every fibre with an OTDR in both directions and hand over the test reports in digital form.",
+    "2.4": "Install overhead cable trays separating copper and fibre, with a total length of 420 m.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers that also verify a fingerprint or face.",
+    "3.2": "Provide one (1) anti-tailgating mantrap at the entrance of the data hall.",
+    "3.3": "Supply and install 46 IP cameras with a resolution of at least 4 MP.",
+    "3.4": "Provide video storage for 90 days of continuous recording from all cameras.",
+    "4.1": "Install a very early smoke detection system (aspirating type) covering the hall, the floor void and the ceiling void.",
+    "4.2": "Install an inert gas extinguishing system for the data hall, including a reserve cylinder bank of the same size as the main bank.",
+    "4.3": "Carry out a room integrity (door fan) test to ISO 14520 and seal any leaks found.",
+    "4.4": "Connect all fire and security alarms to the Employer's monitoring platform over an open, documented protocol.",
+    "4.5": "Portable fire extinguishers will be supplied by the Employer."
+   },
+   "before": {
+    "1.2": "The offer shall remain valid for 60 days from the submission date.",
+    "2.1": "Supply and install 144 fibres of single-mode OS2 trunk cabling on each of two (2) physically separate routes between the meet-me rooms and the data hall.",
+    "3.1": "Supply and install access control on eighteen (18) doors, with card readers.",
+    "3.3": "Supply and install 38 IP cameras with a resolution of at least 4 MP.",
+    "4.5": "Supply 24 portable CO2 fire extinguishers with wall brackets."
+   },
+   "lines": [
+    {
+     "id": "Q1",
+     "text": "Inert gas extinguishing system, main + 100% reserve cylinder bank, with ISO 14520 door fan test and sealing of leaks",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q2",
+     "text": "OS2 single-mode trunk, 288 fibres, per route, installed",
+     "amount": "2 routes"
+    },
+    {
+     "id": "Q3",
+     "text": "Access-controlled door set with card + biometric reader",
+     "amount": "18 doors"
+    },
+    {
+     "id": "Q4",
+     "text": "Bidirectional OTDR testing of all fibres, digital reports",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q5",
+     "text": "VMS server with disk array sized for a 90-day retention, 24/7 recording of every channel",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q6",
+     "text": "Aspirating smoke detection: hall, floor void and ceiling void",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q7",
+     "text": "Mantrap with anti-tailgating detection, data hall entrance",
+     "amount": "1 pc"
+    },
+    {
+     "id": "Q8",
+     "text": "Overhead cable tray, separate copper and fibre compartments",
+     "amount": "420 m"
+    },
+    {
+     "id": "Q9",
+     "text": "IP dome camera, 4 MP, installed",
+     "amount": "46 pcs"
+    },
+    {
+     "id": "Q10",
+     "text": "Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",
+     "amount": "1 lot"
+    },
+    {
+     "id": "Q11",
+     "text": "Shielded class EA copper channel, terminated at panels, labelled",
+     "amount": "1920 links"
+    },
+    {
+     "id": "N1",
+     "text": "Offer validity: 90 days from submission.",
+     "amount": ""
+    },
+    {
+     "id": "N2",
+     "text": "Payment: 30% advance, balance against progress.",
+     "amount": ""
+    },
+    {
+     "id": "N3",
+     "text": "Prices are in EUR and exclude VAT.",
+     "amount": ""
+    }
+   ],
+   "stated_total": "581617.32",
+   "findings": [],
+   "unresolved": [],
+   "arithmetic": {
+    "errors": [],
+    "corrected_total": "581617.32"
+   },
+   "rejections": 0,
+   "seconds": 12.058755707927048,
+   "cost_usd": 0.0019512899999999998
+  }
+ ],
+ "results": [
+  {
+   "method": "agent",
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "split": "dev",
+   "level": "basic",
+   "runs": 1,
+   "quotes": 12,
+   "planted": 31,
+   "found": 31,
+   "recall": 100.0,
+   "false_alarms": 0,
+   "precision": 100.0,
+   "right_type": 96.8,
+   "unsupported": 0,
+   "errors": 0,
+   "avg_seconds": 18.0,
+   "avg_cost": 0.0027
+  },
+  {
+   "method": "baseline",
+   "model": "-",
+   "effort": "-",
+   "split": "dev",
+   "level": "basic",
+   "runs": 1,
+   "quotes": 12,
+   "planted": 31,
+   "found": 26,
+   "recall": 83.9,
+   "false_alarms": 41,
+   "precision": 38.8,
+   "right_type": 69.2,
+   "unsupported": 0,
+   "errors": 0,
+   "avg_seconds": 0.0,
+   "avg_cost": 0.0
+  },
+  {
+   "method": "single",
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "split": "dev",
+   "level": "basic",
+   "runs": 1,
+   "quotes": 12,
+   "planted": 31,
+   "found": 31,
+   "recall": 100.0,
+   "false_alarms": 0,
+   "precision": 100.0,
+   "right_type": 93.5,
+   "unsupported": 1,
+   "errors": 0,
+   "avg_seconds": 10.5,
+   "avg_cost": 0.0018
+  },
+  {
+   "method": "agent",
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "split": "test",
+   "level": "basic",
+   "runs": 3,
+   "quotes": 8,
+   "planted": 57,
+   "found": 57,
+   "recall": 100.0,
+   "false_alarms": 0,
+   "precision": 100.0,
+   "right_type": 94.7,
+   "unsupported": 0,
+   "errors": 0,
+   "avg_seconds": 12.8,
+   "avg_cost": 0.0021
+  },
+  {
+   "method": "baseline",
+   "model": "-",
+   "effort": "-",
+   "split": "test",
+   "level": "basic",
+   "runs": 1,
+   "quotes": 8,
+   "planted": 19,
+   "found": 13,
+   "recall": 68.4,
+   "false_alarms": 15,
+   "precision": 46.4,
+   "right_type": 61.5,
+   "unsupported": 0,
+   "errors": 0,
+   "avg_seconds": 0.0,
+   "avg_cost": 0.0
+  },
+  {
+   "method": "single",
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "split": "test",
+   "level": "basic",
+   "runs": 3,
+   "quotes": 8,
+   "planted": 57,
+   "found": 57,
+   "recall": 100.0,
+   "false_alarms": 0,
+   "precision": 100.0,
+   "right_type": 94.7,
+   "unsupported": 1,
+   "errors": 0,
+   "avg_seconds": 9.5,
+   "avg_cost": 0.0013
+  },
+  {
+   "method": "agent",
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "split": "dev",
+   "level": "hard",
+   "runs": 1,
+   "quotes": 6,
+   "planted": 33,
+   "found": 33,
+   "recall": 100.0,
+   "false_alarms": 0,
+   "precision": 100.0,
+   "right_type": 97.0,
+   "unsupported": 0,
+   "errors": 0,
+   "avg_seconds": 26.1,
+   "avg_cost": 0.0051
+  },
+  {
+   "method": "baseline",
+   "model": "-",
+   "effort": "-",
+   "split": "dev",
+   "level": "hard",
+   "runs": 1,
+   "quotes": 6,
+   "planted": 33,
+   "found": 17,
+   "recall": 51.5,
+   "false_alarms": 50,
+   "precision": 25.4,
+   "right_type": 76.5,
+   "unsupported": 0,
+   "errors": 0,
+   "avg_seconds": 0.0,
+   "avg_cost": 0.0
+  },
+  {
+   "method": "single",
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "split": "dev",
+   "level": "hard",
+   "runs": 1,
+   "quotes": 6,
+   "planted": 33,
+   "found": 33,
+   "recall": 100.0,
+   "false_alarms": 0,
+   "precision": 100.0,
+   "right_type": 93.9,
+   "unsupported": 2,
+   "errors": 0,
+   "avg_seconds": 20.1,
+   "avg_cost": 0.0035
+  },
+  {
+   "method": "agent",
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "split": "test",
+   "level": "hard",
+   "runs": 3,
+   "quotes": 6,
+   "planted": 102,
+   "found": 102,
+   "recall": 100.0,
+   "false_alarms": 0,
+   "precision": 100.0,
+   "right_type": 99.0,
+   "unsupported": 0,
+   "errors": 0,
+   "avg_seconds": 21.8,
+   "avg_cost": 0.0037
+  },
+  {
+   "method": "baseline",
+   "model": "-",
+   "effort": "-",
+   "split": "test",
+   "level": "hard",
+   "runs": 1,
+   "quotes": 6,
+   "planted": 34,
+   "found": 18,
+   "recall": 52.9,
+   "false_alarms": 18,
+   "precision": 50.0,
+   "right_type": 72.2,
+   "unsupported": 0,
+   "errors": 0,
+   "avg_seconds": 0.0,
+   "avg_cost": 0.0
+  },
+  {
+   "method": "single",
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "split": "test",
+   "level": "hard",
+   "runs": 3,
+   "quotes": 6,
+   "planted": 102,
+   "found": 102,
+   "recall": 100.0,
+   "false_alarms": 0,
+   "precision": 100.0,
+   "right_type": 96.1,
+   "unsupported": 1,
+   "errors": 0,
+   "avg_seconds": 16.9,
+   "avg_cost": 0.0025
+  }
+ ]
+}

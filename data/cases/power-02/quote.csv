@@ -1,0 +1,15 @@
+item,description,qty,unit,unit_price,total
+1,"Automatic transfer switch utility/generator, 3200 A",1,pc,30969.82,30969.82
+2,"Main LV switchboard 3200 A, form 4b, IEC 61439",2,pcs,91349.68,182699.36
+3,"Modular online UPS, 500 kW, double conversion, supply and installation",3,pcs,102015.84,306047.52
+4,"Li-ion battery system with cabinets and BMS, 10 min autonomy at 600 kW",3,sets,61201.25,183603.75
+5,"Overhead busbar trunking 1600 A, tap-off every 600 mm",180,m,421.42,75855.6
+6,"Load bank test, full rated load, 4 h, load bank hire included",1,lot,15220.41,15220.41
+7,External maintenance bypass panel,3,pcs,8034.46,24103.38
+8,"Halogen-free power cables, class B2ca, supply, laying and termination",1,lot,95654.19,95654.19
+9,Short-circuit and selectivity study,1,lot,5932.31,5932.31
+10,Tap-off box 63 A 3P with Modbus energy meter,96,pcs,717.68,68897.28
+11,"On-site operator training, 3 days, and as-built drawings",1,lot,4928.27,4928.27
+12,SPD class I+II for main boards,2,pcs,1961.37,3922.74
+13,"Earthing and equipotential bonding, connected to existing ring",1,lot,12235.65,12235.65
+,TOTAL,,,,1010070.28

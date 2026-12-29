@@ -1,0 +1,17 @@
+{
+  "case": "security-02",
+  "tender": "security",
+  "split": "test",
+  "supplier": "Marmara Proses",
+  "level": "basic",
+  "defects": {
+    "2.1": "outdated",
+    "3.1": "outdated",
+    "3.3": "outdated",
+    "1.2": "outdated"
+  },
+  "traps": {
+    "4.3": "bundle"
+  },
+  "math_error": null
+}

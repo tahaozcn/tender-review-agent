@@ -1,0 +1,27 @@
+item,description,qty,unit,unit_price,total
+1,"Option, not in scope of tender: remote monitoring subscription, 12 months",1,lot,3600,3600
+2,"Raised floor, 800 mm, 20 kN/m2, staging room, installed",140,m2,130.06,18208.4
+3,"Network video recorder and storage, 90 days, motion-triggered recording, all cameras",1,lot,16418.11,16418.11
+4,Dust-binding epoxy coating of slab below raised floor,1,lot,14339.25,14339.25
+5,"Equipment ramp with handrails, staging room",1,pc,4996.28,4996.28
+6,"Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",1,lot,9505.16,9505.16
+7,"Cat 6A S/FTP permanent link incl. patch panel port and label, rows F to H",720,links,73.24,52732.8
+8,Perforated floor tile with adjustable damper,140,pcs,121.3,16982.0
+9,Final cleaning to ISO 14644-1 class 8 incl. particle report,1,lot,7621.74,7621.74
+10,"Bidirectional OTDR testing of all fibres, digital reports",1,lot,9192.0,9192.0
+11,"Overhead cable tray, separate copper and fibre compartments",420,m,96.69,40609.8
+12,Project management and documentation,1,lot,12000,12000
+13,"IP bullet camera, 4 MP, outdoor, installed",12,pcs,441.35,5296.2
+14,"Mantrap with anti-tailgating detection, data hall entrance",1,pc,33644.49,33644.49
+15,"Cat 6A S/FTP permanent link incl. patch panel port and label, rows A to E",1200,links,75.51,90612.0
+16,"Double-leaf steel door EI 60, installed",4,pcs,2951.03,11804.12
+17,Access-controlled door set with card + biometric reader,18,doors,2708.94,48760.92
+18,"IP dome camera, 4 MP, indoor, installed",30,pcs,409.0,12270.0
+19,"LED lighting 500 lux incl. emergency lighting, 3 h battery",1,lot,42490.91,42490.91
+20,"Hot aisle containment, self-closing door at one end, fixed panel at the other",8,aisles,12562.7,100501.6
+21,"Raised floor, 800 mm, 20 kN/m2, white space, installed",480,m2,138.94,66691.2
+22,"OS2 single-mode trunk, 288 fibres, per route, installed",2,routes,31383.04,62766.08
+23,"Aspirating smoke detection: hall, floor void and ceiling void",1,lot,37706.63,37706.63
+24,"Inert gas extinguishing system, main + 100% reserve cylinder bank, with ISO 14520 door fan test and sealing of leaks",1,lot,173594.31,173594.31
+25,"Blanking panel 1U, tool-free",1500,pcs,2.3,3105.0
+,TOTAL,,,,895449.0

@@ -1,0 +1,12 @@
+item,description,qty,unit,unit_price,total
+1,"Modular online UPS, 600 kW, double conversion, supply and installation",3,pcs,114448.62,343345.86
+2,"On-site operator training, 3 days, and as-built drawings",1,lot,4658.13,4658.13
+3,External maintenance bypass panel,3,pcs,8151.69,24455.07
+4,"Overhead busbar trunking 1600 A, tap-off every 600 mm",240,m,391.44,93945.6
+5,Tap-off box 63 A 3P with Modbus energy meter,96,pcs,665.59,63896.64
+6,Surge protection device type 1+2,2,pcs,1950.84,3901.68
+7,"Li-ion battery system with cabinets and BMS, 10 min autonomy at 600 kW",3,sets,66213.86,198641.58
+8,"Halogen-free power cables, class B2ca, supply, laying and termination",1,lot,94926.62,94926.62
+9,"Earthing and equipotential bonding, connected to existing ring",1,lot,11658.76,11658.76
+10,"Main LV switchboard 3200 A, form 4b, IEC 61439, with integrated 3200 A automatic transfer switch between utility and generator incomers",2,pcs,87906.33,175812.66
+,TOTAL,,,,1015242.6

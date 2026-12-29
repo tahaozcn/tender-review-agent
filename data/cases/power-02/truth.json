@@ -1,0 +1,16 @@
+{
+  "case": "power-02",
+  "tender": "power",
+  "split": "dev",
+  "supplier": "Nordwind Systems",
+  "level": "basic",
+  "defects": {
+    "2.1": "outdated",
+    "3.2": "outdated",
+    "1.3": "outdated"
+  },
+  "traps": {
+    "4.3": "alt"
+  },
+  "math_error": null
+}

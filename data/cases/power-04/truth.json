@@ -1,0 +1,16 @@
+{
+  "case": "power-04",
+  "tender": "power",
+  "split": "dev",
+  "supplier": "Marmara Proses",
+  "level": "basic",
+  "defects": {
+    "2.2": "short",
+    "3.3": "short",
+    "4.1": "short"
+  },
+  "traps": {
+    "3.4": "bundle"
+  },
+  "math_error": "line"
+}

@@ -1,0 +1,13 @@
+item,description,qty,unit,unit_price,total
+1,"OS2 single-mode trunk, 288 fibres, per route, installed, tested both ways by OTDR on every fibre, digital reports handed over",2,routes,32550.96,65101.92
+2,"VESDA-type air sampling network for room, raised floor and ceiling plenum",1,lot,39506.13,39506.13
+3,"IP dome camera, 4 MP, installed",46,pcs,432.71,19904.66
+4,Door fan room integrity test ISO 14520 incl. sealing,1,lot,5421.53,5421.53
+5,"Interlocking security portal, single-person passage, DH2 entry",1,pc,32178.46,32178.46
+6,"Inert gas extinguishing system, main + 100% reserve cylinder bank",1,lot,166462.51,166462.51
+7,"Network video recorder and storage, 90 days continuous, all cameras",1,lot,25577.68,25577.68
+8,"Overhead cable tray, separate copper and fibre compartments",420,m,90.43,37980.6
+9,"Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",1,lot,9415.37,9415.37
+10,Cat 6A S/FTP permanent link incl. patch panel port and label,1920,links,76.72,147302.4
+11,Access-controlled door set with card + biometric reader,18,doors,2713.67,48846.06
+,TOTAL,,,,597697.32

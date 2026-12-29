@@ -1,0 +1,33 @@
+item,description,qty,unit,unit_price,total
+1,Project management and documentation,1,lot,12000,12000
+2,"Protection coordination report incl. fault level calculation, issued before production",1,lot,5832.36,5832.36
+3,"CRAH unit, 120 kW sensible, EC fans, north side",7,pcs,22529.35,157705.45
+4,"Load bank test, full rated load, 4 h, load bank hire included",1,lot,15365.0,15365.0
+5,"Preventive maintenance, 24 months, 4 visits in total",1,lot,12240.27,12240.27
+6,"On-site operator training, 3 days, and as-built drawings",1,lot,4606.06,4606.06
+7,External maintenance bypass panel,3,pcs,7688.17,23064.51
+8,"Modular online UPS, 600 kW, double conversion, system A, supply and installation",1,pc,116675.59,116675.59
+9,"Chilled water buffer tank, 10 m3, vessel 1",1,pc,14341.17,14341.17
+10,"Overhead busbar trunking 1600 A, tap-off every 600 mm, rows A to E",150,m,405.01,60751.5
+11,Chilled water pump with VSD (2 duty + 1 standby),3,pcs,9211.06,27633.18
+12,Plant controller with BACnet/IP integration to existing BMS,1,lot,23163.16,23163.16
+13,"Air-cooled free-cooling chiller, 750 kW at 38 °C ambient",3,pcs,135429.1,406287.3
+14,"Chilled water buffer tank, 10 m3, vessel 2",1,pc,15006.45,15006.45
+15,"Pre-insulated steel pipework incl. valves, supports and pressure test",1,lot,197394.86,197394.86
+16,"Li-ion battery system with cabinets and BMS, 10 min autonomy at 600 kW",3,sets,62401.22,187203.66
+17,Tap-off box 63 A 3P with Modbus energy meter,96,pcs,724.97,69597.12
+18,"Critical spares: 1 compressor, 2 fan motors, 1 controller board",1,set,17249.19,17249.19
+19,"CRAH unit, 120 kW sensible, EC fans, south side",6,pcs,20566.67,123400.02
+20,"Acoustic enclosure for chiller, max. 60 dB(A) at 10 m",3,pcs,16124.9,48374.7
+21,Surge protection device type 1+2,2,pcs,1891.98,3783.96
+22,"Crane hire, lifting and positioning on roof",1,lot,13386.14,13386.14
+23,"Main LV switchboard 3200 A, form 4b, IEC 61439",2,pcs,81872.57,163745.14
+24,"Automatic transfer switch utility/generator, 3200 A",1,pc,33175.22,33175.22
+25,"Halogen-free power cables, class Cca, supply, laying and termination",1,lot,85317.89,85317.89
+26,Leak detection system with under-floor sensing cable along CHW pipes,1,lot,14993.14,14993.14
+27,"Overhead busbar trunking 1600 A, tap-off every 600 mm, rows F to H",90,m,385.8,34722.0
+28,"Earthing and equipotential bonding, connected to existing ring",1,lot,11771.74,11771.74
+29,Commissioning incl. 24 h integrated heat load test at 100% load,1,lot,19291.33,19291.33
+30,"Modular online UPS, 600 kW, double conversion, system B, supply and installation",1,pc,120005.47,120005.47
+31,"Option, not in scope of tender: remote monitoring subscription, 12 months",1,lot,3600,3600
+,TOTAL,,,,2041683.58

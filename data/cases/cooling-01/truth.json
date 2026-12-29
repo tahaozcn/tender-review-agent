@@ -1,0 +1,14 @@
+{
+  "case": "cooling-01",
+  "tender": "cooling",
+  "split": "dev",
+  "supplier": "Nordwind Systems",
+  "level": "basic",
+  "defects": {},
+  "traps": {
+    "2.4": "bundle",
+    "3.5": "alt",
+    "2.3": "alt"
+  },
+  "math_error": "total"
+}

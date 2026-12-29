@@ -1,0 +1,22 @@
+{
+  "case": "mep-02",
+  "tender": "mep",
+  "split": "dev",
+  "supplier": "Nordwind Systems",
+  "level": "hard",
+  "defects": {
+    "2.2": "short",
+    "3.2": "short",
+    "4.5": "excluded",
+    "6.3": "short",
+    "7.4": "excluded",
+    "8.2": "short"
+  },
+  "traps": {
+    "2.1": "split",
+    "7.1": "split",
+    "3.4": "bundle",
+    "6.4": "bundle"
+  },
+  "math_error": "line"
+}

@@ -1,0 +1,29 @@
+item,description,qty,unit,unit_price,total
+1,"Modular online UPS, 600 kW, double conversion, duty units, supply and installation",2,pcs,111733.67,223467.34
+2,"Air-cooled free-cooling chiller, 750 kW at 38 °C ambient, refrigerant R-1234ze (GWP < 10)",3,pcs,144646.6,433939.8
+3,"Modular online UPS, 600 kW, double conversion, redundant unit, supply and installation",1,pc,114457.38,114457.38
+4,"Option, not in scope of tender: remote monitoring subscription, 12 months",1,lot,3600,3600
+5,"Tap-off box 63 A 3P with energy meter, pulse output",96,pcs,573.85,55089.6
+6,"Li-ion battery system with cabinets and BMS, 10 min autonomy at 600 kW",3,sets,66787.52,200362.56
+7,"Main LV switchboard 3200 A, form 4b, IEC 61439",2,pcs,81859.2,163718.4
+8,Project management and documentation,1,lot,12000,12000
+9,"On-site operator training, 3 days, and as-built drawings",1,lot,5066.78,5066.78
+10,Surge protection device type 2,2,pcs,789.43,1578.86
+11,Short-circuit and selectivity study,1,lot,6333.32,6333.32
+12,Plant controller with BACnet/IP integration to existing BMS,1,lot,23925.23,23925.23
+13,"Automatic transfer switch utility/generator, 3200 A",1,pc,31096.84,31096.84
+14,"Crane hire, lifting and positioning on roof",1,lot,13923.86,13923.86
+15,"Overhead busbar trunking 1600 A, tap-off every 600 mm",180,m,398.26,71686.8
+16,Chilled water pump with VSD (2 duty + 1 standby),3,pcs,9492.1,28476.3
+17,Commissioning incl. 24 h integrated heat load test at 100% load,1,lot,19099.87,19099.87
+18,Pre-insulated steel pipework incl. valves and supports; pressure test not included,1,lot,170048.55,170048.55
+19,"Chilled water buffer tank, 10 m3, vessel 1",1,pc,13931.22,13931.22
+20,"Halogen-free power cables, class B2ca, supply, laying and termination, incl. earthing, equipotential bonding and tie-in to the existing earth ring",1,lot,93706.41,93706.41
+21,"Chilled water buffer tank, 10 m3, vessel 2",1,pc,15320.02,15320.02
+22,External maintenance bypass panel,3,pcs,8073.79,24221.37
+23,"Acoustic enclosure for chiller, max. 60 dB(A) at 10 m",3,pcs,15629.77,46889.31
+24,"Preventive maintenance, 24 months, 4 visits per year",1,lot,22029.23,22029.23
+25,"Critical spares: 1 compressor, 1 fan motor, 1 controller board",1,set,15668.42,15668.42
+26,"CRAH unit, 120 kW sensible, EC fans",14,pcs,22262.29,311672.06
+27,"Load bank test, full rated load, 4 h, load bank hire included",1,lot,14891.8,14891.8
+,TOTAL,,,,2136201.33

@@ -1,0 +1,16 @@
+{
+  "case": "cooling-03",
+  "tender": "cooling",
+  "split": "dev",
+  "supplier": "Marmara Proses",
+  "level": "basic",
+  "defects": {
+    "3.5": "excluded",
+    "2.4": "excluded",
+    "4.4": "short"
+  },
+  "traps": {
+    "2.2": "bundle"
+  },
+  "math_error": null
+}

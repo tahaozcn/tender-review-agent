@@ -1,0 +1,29 @@
+item,description,qty,unit,unit_price,total
+1,"Option, not in scope of tender: remote monitoring subscription, 12 months",1,lot,3600,3600
+2,"Main LV switchboard 3200 A, form 4b, IEC 61439",2,pcs,85158.39,170316.78
+3,"Li-ion battery system with cabinets and BMS, 10 min autonomy at 300 kW",3,sets,39913.96,119741.88
+4,"Chilled water buffer tank, 20 m3",1,pc,27482.59,27482.59
+5,"Critical spares: 1 compressor, 2 fan motors, 1 controller board",1,set,17556.28,17556.28
+6,"Overhead busbar trunking 1600 A, tap-off every 600 mm, rows A to E",150,m,388.92,58338.0
+7,Plant controller with BACnet/IP integration to existing BMS,1,lot,24460.64,24460.64
+8,"Preventive maintenance, 24 months, 4 visits per year",1,lot,23240.42,23240.42
+9,"Automatic transfer switch utility/generator, 3200 A",1,pc,31980.41,31980.41
+10,Project management and documentation,1,lot,12000,12000
+11,Tap-off box 63 A 3P with Modbus energy meter,96,pcs,693.24,66551.04
+12,"Earthing and equipotential bonding, connected to existing ring",1,lot,11846.04,11846.04
+13,"On-site operator training, 3 days, and as-built drawings",1,lot,4898.41,4898.41
+14,"Crane hire, lifting and positioning on roof",1,lot,14112.02,14112.02
+15,"Overhead busbar trunking 1600 A, tap-off every 600 mm, rows F to H",90,m,432.48,38923.2
+16,"Air-cooled free-cooling chiller, 750 kW at 38 °C ambient",3,pcs,143726.41,431179.23
+17,Commissioning incl. 24 h integrated heat load test at 75% load,1,lot,18388.25,18388.25
+18,Surge protection device type 1+2,2,pcs,1904.44,3808.88
+19,"Load bank test, full rated load, 4 h, load bank hire included",1,lot,15148.11,15148.11
+20,"CRAH unit, 120 kW sensible, EC fans, north side",8,pcs,21306.59,170452.72
+21,"CRAH unit, 120 kW sensible, EC fans, south side",6,pcs,22494.26,134965.56
+22,"Pre-insulated steel pipework incl. valves, supports and pressure test",1,lot,177324.59,177324.59
+23,Chilled water pump with VSD (2 duty + 1 standby),3,pcs,9592.32,28776.96
+24,"Modular online UPS, 600 kW, double conversion, supply and installation, each with external wrap-around maintenance bypass panel",3,pcs,111876.45,335629.35
+25,"Halogen-free power cables, class B2ca, supply, laying and termination",1,lot,99020.39,99020.39
+26,"Acoustic enclosure for chiller, max. 60 dB(A) at 20 m",3,pcs,11358.81,34076.43
+27,Leak detection system with under-floor sensing cable along CHW pipes,1,lot,14950.87,14950.87
+,TOTAL,,,,2088769.05

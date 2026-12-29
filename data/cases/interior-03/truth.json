@@ -1,0 +1,22 @@
+{
+  "case": "interior-03",
+  "tender": "interior",
+  "split": "test",
+  "supplier": "Marmara Proses",
+  "level": "hard",
+  "defects": {
+    "4.1": "short",
+    "4.3": "excluded",
+    "6.1": "short",
+    "6.3": "short",
+    "8.3": "missing",
+    "3.3": "outdated",
+    "8.2": "excluded"
+  },
+  "traps": {
+    "2.4": "split",
+    "2.3": "bundle",
+    "3.2": "alt"
+  },
+  "math_error": null
+}

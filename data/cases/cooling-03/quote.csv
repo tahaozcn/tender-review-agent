@@ -1,0 +1,12 @@
+item,description,qty,unit,unit_price,total
+1,"Critical spares: 2 fan motors, 1 controller board",1,set,5234.46,5234.46
+2,"Air-cooled free-cooling chiller, 750 kW at 38 °C ambient, refrigerant R-1234ze (GWP < 10)",3,pcs,142984.93,428954.79
+3,Chilled water pump with VSD (2 duty + 1 standby),3,pcs,8924.77,26774.31
+4,"Pre-insulated steel pipework incl. valves, supports and pressure test",1,lot,189386.61,189386.61
+5,"Acoustic enclosure for chiller, max. 60 dB(A) at 10 m",3,pcs,17415.69,52247.07
+6,"Chilled water buffer tank, 20 m3",1,pc,26169.26,26169.26
+7,"CRAH unit, 120 kW sensible, EC fans",14,pcs,22042.54,308595.56
+8,Commissioning incl. 24 h integrated heat load test at 100% load,1,lot,20267.53,20267.53
+9,"Preventive maintenance, 24 months, 4 visits per year",1,lot,23370.37,23370.37
+10,Plant controller with BACnet/IP integration to existing BMS,1,lot,24835.16,24835.16
+,TOTAL,,,,1105835.12

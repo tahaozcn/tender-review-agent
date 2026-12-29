@@ -1,0 +1,35 @@
+[project]
+name = "tender-review-agent"
+version = "0.1.0"
+description = "Compares supplier quotes with revised tender documents and shows the clause behind every finding"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=2.24,<3",
+    "fastapi>=0.168",
+    "uvicorn>=0.58",
+    "python-multipart>=0.0.37",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9", "httpx>=0.29", "ruff>=0.17"]
+
+[project.scripts]
+tenderreview = "tenderreview.__main__:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["tenderreview"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501"] # tender clauses are long sentences

@@ -1,0 +1,28 @@
+item,description,qty,unit,unit_price,total
+1,"Cat 6A S/FTP permanent link incl. patch panel port and label, rows F to H",720,links,70.54,50788.8
+2,"Cat 6A S/FTP permanent link incl. patch panel port and label, rows A to E",1200,links,77.57,93084.0
+3,"Mantrap with anti-tailgating detection, data hall entrance",1,pc,35428.17,35428.17
+4,Project management and documentation,1,lot,12000,12000
+5,"Raised floor, 800 mm, 20 kN/m2, white space, installed",480,m2,138.55,66504.0
+6,Access-controlled door set with card + biometric reader,18,doors,2687.12,48368.16
+7,"Bidirectional OTDR testing of all fibres, digital reports",1,lot,9342.51,9342.51
+8,"OS2 single-mode trunk, 288 fibres, per route, installed",2,routes,31297.54,62595.08
+9,Final cleaning to ISO 14644-1 class 8 incl. particle report,1,lot,7159.78,7159.78
+10,"Aspirating smoke detection: hall, floor void and ceiling void",1,lot,39973.84,39973.84
+11,"Double-leaf steel door EI 90, installed",4,pcs,3715.49,14861.96
+12,"Overhead cable tray for fibre, separate run",210,m,91.96,19311.6
+13,"Blanking panel 1U, tool-free",1500,pcs,2.3,3450.0
+14,"Equipment ramp with handrails, staging room",1,pc,5162.16,5162.16
+15,"Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",1,lot,9995.25,9995.25
+16,"IP dome camera, 4 MP, indoor, installed",34,pcs,437.86,14887.24
+17,"Raised floor, 800 mm, 20 kN/m2, staging room, installed",140,m2,138.04,19325.6
+18,"Inert gas extinguishing system, main + 100% reserve cylinder bank, with ISO 14520 door fan test and sealing of leaks",1,lot,166427.16,166427.16
+19,Overhead cable tray for copper,210,m,90.08,18916.8
+20,"Option, not in scope of tender: remote monitoring subscription, 12 months",1,lot,3600,3600
+21,"Two-component resin sealer on concrete under access floor, prevents dusting",1,lot,14302.48,14302.48
+22,"LED lighting 500 lux incl. emergency lighting, 3 h battery",1,lot,40181.64,40181.64
+23,"IP bullet camera, 4 MP, outdoor, installed",12,pcs,457.93,5495.16
+24,"HAC enclosure per corridor: roof panels, two auto-closing door sets (front and rear)",8,sets,14600.2,116801.6
+25,Perforated floor tile with adjustable damper,140,pcs,120.21,16829.4
+26,"VMS server with disk array sized for a 90-day retention, 24/7 recording of every channel",1,lot,27651.5,27651.5
+,TOTAL,,,,922443.89

@@ -1,0 +1,17 @@
+{
+  "case": "cooling-05",
+  "tender": "cooling",
+  "split": "dev",
+  "supplier": "Karaca Endustri",
+  "level": "basic",
+  "defects": {
+    "2.3": "short",
+    "3.4": "short",
+    "4.1": "short",
+    "1.2": "short"
+  },
+  "traps": {
+    "3.5": "alt"
+  },
+  "math_error": null
+}

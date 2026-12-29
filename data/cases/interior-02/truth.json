@@ -1,0 +1,21 @@
+{
+  "case": "interior-02",
+  "tender": "interior",
+  "split": "test",
+  "supplier": "Altin Kule Teknik",
+  "level": "hard",
+  "defects": {
+    "2.1": "excluded",
+    "3.3": "short",
+    "3.4": "short",
+    "7.1": "short",
+    "8.1": "short",
+    "8.4": "excluded"
+  },
+  "traps": {
+    "2.2": "split",
+    "6.1": "split",
+    "4.3": "bundle"
+  },
+  "math_error": "line"
+}

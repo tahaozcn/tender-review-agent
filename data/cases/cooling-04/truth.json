@@ -1,0 +1,15 @@
+{
+  "case": "cooling-04",
+  "tender": "cooling",
+  "split": "dev",
+  "supplier": "Delta Saha",
+  "level": "basic",
+  "defects": {
+    "2.2": "missing",
+    "3.3": "missing"
+  },
+  "traps": {
+    "2.4": "bundle"
+  },
+  "math_error": null
+}

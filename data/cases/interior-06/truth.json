@@ -1,0 +1,22 @@
+{
+  "case": "interior-06",
+  "tender": "interior",
+  "split": "test",
+  "supplier": "Nordwind Systems",
+  "level": "hard",
+  "defects": {
+    "8.4": "missing",
+    "4.3": "missing",
+    "1.2": "short",
+    "2.2": "short",
+    "3.4": "short",
+    "6.3": "short",
+    "8.2": "short"
+  },
+  "traps": {
+    "3.3": "split",
+    "6.2": "bundle",
+    "2.3": "bundle"
+  },
+  "math_error": null
+}

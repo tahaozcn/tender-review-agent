@@ -1,0 +1,29 @@
+item,description,qty,unit,unit_price,total
+1,"IP bullet camera, 4 MP, outdoor, installed",12,pcs,463.49,5561.88
+2,"Bidirectional OTDR testing of all fibres, digital reports",1,lot,9394.87,9394.87
+3,Final cleaning to ISO 14644-1 class 8 incl. particle report,1,lot,7116.61,7116.61
+4,"IP dome camera, 4 MP, indoor, installed",34,pcs,434.09,14759.06
+5,"Raised floor, 800 mm, 20 kN/m2, white space, installed",480,m2,142.44,68371.2
+6,"LED lighting 500 lux incl. emergency lighting, 1 h battery",1,lot,38311.12,38311.12
+7,"Cat 6A S/FTP permanent link incl. patch panel port and label, rows A to E",1200,links,71.13,85356.0
+8,"Blanking panel 1U, tool-free",1500,pcs,2.47,3705.0
+9,"Overhead cable tray for fibre, separate run",210,m,86.62,18190.2
+10,"OS2 single-mode trunk, 288 fibres, per route, installed",2,routes,32776.91,65553.82
+11,"Mantrap with anti-tailgating detection, data hall entrance",1,pc,33333.99,33333.99
+12,Project management and documentation,1,lot,12000,12000
+13,"Network video recorder and storage, 90 days continuous, all cameras",1,lot,26920.41,26920.41
+14,"Raised floor, 800 mm, 20 kN/m2, staging room, installed",100,m2,134.13,13413.0
+15,Door fan room integrity test ISO 14520 incl. sealing,1,lot,5141.4,5141.4
+16,Dust-binding epoxy coating of slab below raised floor,1,lot,13895.13,13895.13
+17,"Option, not in scope of tender: remote monitoring subscription, 12 months",1,lot,3600,3600
+18,"Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",1,lot,10023.37,10023.37
+19,"Cat 6A S/FTP permanent link incl. patch panel port and label, rows F to H",620,links,72.09,44695.8
+20,"Inert gas extinguishing system, main + 100% reserve cylinder bank",1,lot,168722.42,168722.42
+21,"Aspirating smoke detection: hall, floor void and ceiling void",1,lot,39761.96,39761.96
+22,"Double-leaf steel door EI 90, installed",4,pcs,3879.7,15518.8
+23,"Equipment ramp with handrails, staging room",1,pc,5411.81,5411.81
+24,Overhead cable tray for copper,210,m,87.78,18433.8
+25,"HAC enclosure per corridor: roof panels, two auto-closing door sets (front and rear)",8,sets,14271.29,114170.32
+26,Perforated floor tile with adjustable damper,140,pcs,115.43,16160.2
+27,"Access-controlled door set with card reader, prepared for a biometric module",18,doors,1778.6,32014.8
+,TOTAL,,,,889536.97

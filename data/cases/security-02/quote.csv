@@ -1,0 +1,13 @@
+item,description,qty,unit,unit_price,total
+1,"Alarm integration to Employer's monitoring platform (Modbus TCP, documented)",1,lot,9779.9,9779.9
+2,"Overhead cable tray, separate copper and fibre compartments",420,m,100.35,42147.0
+3,Access-controlled door set with card reader,18,doors,1654.37,29778.66
+4,"Network video recorder and storage, 90 days continuous, all cameras",1,lot,25474.61,25474.61
+5,"IP dome camera, 4 MP, installed",38,pcs,437.31,16617.78
+6,"Mantrap with anti-tailgating detection, data hall entrance",1,pc,33874.22,33874.22
+7,Cat 6A S/FTP permanent link incl. patch panel port and label,1920,links,74.85,143712.0
+8,"Aspirating smoke detection: hall, floor void and ceiling void",1,lot,36954.21,36954.21
+9,"Bidirectional OTDR testing of all fibres, digital reports",1,lot,8574.82,8574.82
+10,"Inert gas extinguishing system, main + 100% reserve cylinder bank, with ISO 14520 door fan test and sealing of leaks",1,lot,167659.52,167659.52
+11,"OS2 single-mode trunk, 144 fibres, per route, installed",2,routes,18319.43,36638.86
+,TOTAL,,,,551211.58

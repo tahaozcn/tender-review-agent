@@ -1,0 +1,14 @@
+item,description,qty,unit,unit_price,total
+1,"Li-ion battery system with cabinets and BMS, 5 min autonomy at 600 kW",3,sets,42895.0,128685.0
+2,External maintenance bypass panel,3,pcs,7380.99,22142.97
+3,"Overhead busbar trunking 1600 A, tap-off every 600 mm",240,m,414.7,89575.2
+4,"Main LV switchboard 3200 A, form 4b, IEC 61439, with integrated 3200 A automatic transfer switch between utility and generator incomers",2,pcs,88066.46,176132.92
+5,Short-circuit and selectivity study,1,lot,6269.32,6269.32
+6,"Modular online UPS, 600 kW, double conversion, supply and installation",3,pcs,120753.85,362261.55
+7,"On-site operator training, 3 days, and as-built drawings",1,lot,4871.51,4871.51
+8,"PVC insulated power cables, class Eca, supply, laying and termination",1,lot,64363.73,64363.73
+9,"Tap-off box 63 A 3P, without metering",96,pcs,438.64,42109.44
+10,"Earthing and equipotential bonding, connected to existing ring",1,lot,11174.45,11174.45
+11,"Load bank test, full rated load, 4 h, load bank hire included",1,lot,14412.75,14412.75
+12,Surge protection device type 1+2,2,pcs,1951.02,3902.04
+,TOTAL,,,,925900.88

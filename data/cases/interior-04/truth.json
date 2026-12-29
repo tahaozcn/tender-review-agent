@@ -1,0 +1,19 @@
+{
+  "case": "interior-04",
+  "tender": "interior",
+  "split": "test",
+  "supplier": "Delta Saha",
+  "level": "hard",
+  "defects": {},
+  "traps": {
+    "2.2": "split",
+    "2.4": "split",
+    "3.3": "split",
+    "6.1": "split",
+    "7.1": "alt",
+    "8.3": "alt",
+    "4.3": "bundle",
+    "3.4": "alt"
+  },
+  "math_error": null
+}

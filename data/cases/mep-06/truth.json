@@ -1,0 +1,22 @@
+{
+  "case": "mep-06",
+  "tender": "mep",
+  "split": "dev",
+  "supplier": "Karaca Endustri",
+  "level": "hard",
+  "defects": {
+    "4.4": "missing",
+    "6.2": "missing",
+    "2.2": "short",
+    "6.3": "short",
+    "7.4": "excluded",
+    "8.2": "short",
+    "5.2": "short"
+  },
+  "traps": {
+    "3.2": "split",
+    "2.3": "bundle",
+    "7.1": "split"
+  },
+  "math_error": null
+}

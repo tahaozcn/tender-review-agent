@@ -1,0 +1,16 @@
+{
+  "case": "power-05",
+  "tender": "power",
+  "split": "dev",
+  "supplier": "Delta Saha",
+  "level": "basic",
+  "defects": {
+    "2.4": "excluded",
+    "4.2": "excluded",
+    "4.5": "short"
+  },
+  "traps": {
+    "2.2": "alt"
+  },
+  "math_error": null
+}
